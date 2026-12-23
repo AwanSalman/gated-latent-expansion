@@ -1,0 +1,1 @@
+{"weight": 30.0, "tau": 0.1, "batch": 8, "free_bits": 0.5, "loss": "-weight * mean(min(masked mean|G(x,z1)-G(x,z2)| / mean|z1-z2|, tau)); KL per dim floored at free_bits"}

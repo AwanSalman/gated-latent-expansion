@@ -1,0 +1,65 @@
+{
+  "path": "runs/metaworld_r1/seed0/ours/push-wall/model.pt",
+  "type": "skill",
+  "old_tasks": {
+    "reach": {
+      "success": 0.96,
+      "n": 50
+    },
+    "push": {
+      "success": 0.9,
+      "n": 50
+    },
+    "pick-place": {
+      "success": 0.96,
+      "n": 50
+    },
+    "door-open": {
+      "success": 0.82,
+      "n": 50
+    },
+    "drawer-open": {
+      "success": 1.0,
+      "n": 50
+    },
+    "drawer-close": {
+      "success": 1.0,
+      "n": 50
+    },
+    "button-press-topdown": {
+      "success": 1.0,
+      "n": 50
+    },
+    "peg-insert-side": {
+      "success": 0.66,
+      "n": 50
+    },
+    "window-open": {
+      "success": 1.0,
+      "n": 50
+    },
+    "window-close": {
+      "success": 1.0,
+      "n": 50
+    }
+  },
+  "old_success_mean": 0.93,
+  "new_task": {
+    "push-wall": {
+      "success": 0.06,
+      "n": 50,
+      "mode_counts": {
+        "-1": 1,
+        "0": 1,
+        "1": 1
+      },
+      "demo_modes": [
+        0,
+        1
+      ],
+      "coverage": 1.0,
+      "consistency": 0.8333333333333334,
+      "n_latents": 1
+    }
+  }
+}

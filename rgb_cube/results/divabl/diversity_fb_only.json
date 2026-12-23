@@ -1,0 +1,5139 @@
+{
+ "summary": {
+  "fb_only": {
+   "rollouts": 512,
+   "success": 0.568359375,
+   "scenes_with_2plus_successes": 41,
+   "both_sides": 0.0,
+   "lateral_spread_cm": 0.5140453709485333,
+   "code_purity": 0.9161114288554866,
+   "outer_fraction": 0.0859106529209622
+  }
+ },
+ "scenes": 64,
+ "codes": 8,
+ "code_seed": 2026,
+ "task": "keepout",
+ "rows": [
+  {
+   "model": "fb_only",
+   "scene": 0,
+   "reset_seed": 62002101,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06976177921767379
+  },
+  {
+   "model": "fb_only",
+   "scene": 0,
+   "reset_seed": 62002101,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.07527680688150605
+  },
+  {
+   "model": "fb_only",
+   "scene": 0,
+   "reset_seed": 62002101,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0716063194764947
+  },
+  {
+   "model": "fb_only",
+   "scene": 0,
+   "reset_seed": 62002101,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.07411536804871606
+  },
+  {
+   "model": "fb_only",
+   "scene": 0,
+   "reset_seed": 62002101,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.07323134168817105
+  },
+  {
+   "model": "fb_only",
+   "scene": 0,
+   "reset_seed": 62002101,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0773447350825762
+  },
+  {
+   "model": "fb_only",
+   "scene": 0,
+   "reset_seed": 62002101,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.07036524936148843
+  },
+  {
+   "model": "fb_only",
+   "scene": 0,
+   "reset_seed": 62002101,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06862990078706573
+  },
+  {
+   "model": "fb_only",
+   "scene": 1,
+   "reset_seed": 62002102,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0567660468728762
+  },
+  {
+   "model": "fb_only",
+   "scene": 1,
+   "reset_seed": 62002102,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05910629653958155
+  },
+  {
+   "model": "fb_only",
+   "scene": 1,
+   "reset_seed": 62002102,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06700553848160092
+  },
+  {
+   "model": "fb_only",
+   "scene": 1,
+   "reset_seed": 62002102,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06701240071386805
+  },
+  {
+   "model": "fb_only",
+   "scene": 1,
+   "reset_seed": 62002102,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06704537175014715
+  },
+  {
+   "model": "fb_only",
+   "scene": 1,
+   "reset_seed": 62002102,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06922088189561322
+  },
+  {
+   "model": "fb_only",
+   "scene": 1,
+   "reset_seed": 62002102,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06075041023126616
+  },
+  {
+   "model": "fb_only",
+   "scene": 1,
+   "reset_seed": 62002102,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.056151992710423544
+  },
+  {
+   "model": "fb_only",
+   "scene": 2,
+   "reset_seed": 62002103,
+   "code": 0,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 2,
+   "reset_seed": 62002103,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.0065415233794401
+  },
+  {
+   "model": "fb_only",
+   "scene": 2,
+   "reset_seed": 62002103,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.003261621480781214
+  },
+  {
+   "model": "fb_only",
+   "scene": 2,
+   "reset_seed": 62002103,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.006960245792432691
+  },
+  {
+   "model": "fb_only",
+   "scene": 2,
+   "reset_seed": 62002103,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.007017176898337285
+  },
+  {
+   "model": "fb_only",
+   "scene": 2,
+   "reset_seed": 62002103,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.04066540721253044
+  },
+  {
+   "model": "fb_only",
+   "scene": 2,
+   "reset_seed": 62002103,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.017547289412578358
+  },
+  {
+   "model": "fb_only",
+   "scene": 2,
+   "reset_seed": 62002103,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.004109349059069156
+  },
+  {
+   "model": "fb_only",
+   "scene": 3,
+   "reset_seed": 62002104,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.02970638955411634
+  },
+  {
+   "model": "fb_only",
+   "scene": 3,
+   "reset_seed": 62002104,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.04838891153273878
+  },
+  {
+   "model": "fb_only",
+   "scene": 3,
+   "reset_seed": 62002104,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.03727395372081141
+  },
+  {
+   "model": "fb_only",
+   "scene": 3,
+   "reset_seed": 62002104,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.021750611299991778
+  },
+  {
+   "model": "fb_only",
+   "scene": 3,
+   "reset_seed": 62002104,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.030945738490645393
+  },
+  {
+   "model": "fb_only",
+   "scene": 3,
+   "reset_seed": 62002104,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.02523015582900375
+  },
+  {
+   "model": "fb_only",
+   "scene": 3,
+   "reset_seed": 62002104,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.018403405873532588
+  },
+  {
+   "model": "fb_only",
+   "scene": 3,
+   "reset_seed": 62002104,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.04630621734974642
+  },
+  {
+   "model": "fb_only",
+   "scene": 4,
+   "reset_seed": 62002105,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.15123573032545662
+  },
+  {
+   "model": "fb_only",
+   "scene": 4,
+   "reset_seed": 62002105,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.139722151640585
+  },
+  {
+   "model": "fb_only",
+   "scene": 4,
+   "reset_seed": 62002105,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.08489076473351784
+  },
+  {
+   "model": "fb_only",
+   "scene": 4,
+   "reset_seed": 62002105,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.10071267035092159
+  },
+  {
+   "model": "fb_only",
+   "scene": 4,
+   "reset_seed": 62002105,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.11375852336813828
+  },
+  {
+   "model": "fb_only",
+   "scene": 4,
+   "reset_seed": 62002105,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.12155023035065374
+  },
+  {
+   "model": "fb_only",
+   "scene": 4,
+   "reset_seed": 62002105,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.11945919671875742
+  },
+  {
+   "model": "fb_only",
+   "scene": 4,
+   "reset_seed": 62002105,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.13905599065277768
+  },
+  {
+   "model": "fb_only",
+   "scene": 5,
+   "reset_seed": 62002106,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.006410113779630027
+  },
+  {
+   "model": "fb_only",
+   "scene": 5,
+   "reset_seed": 62002106,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0042152558107442836
+  },
+  {
+   "model": "fb_only",
+   "scene": 5,
+   "reset_seed": 62002106,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0037801697078233437
+  },
+  {
+   "model": "fb_only",
+   "scene": 5,
+   "reset_seed": 62002106,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.006541127148565223
+  },
+  {
+   "model": "fb_only",
+   "scene": 5,
+   "reset_seed": 62002106,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.004115132019859278
+  },
+  {
+   "model": "fb_only",
+   "scene": 5,
+   "reset_seed": 62002106,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.0002292513541343985
+  },
+  {
+   "model": "fb_only",
+   "scene": 5,
+   "reset_seed": 62002106,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0021632690335279836
+  },
+  {
+   "model": "fb_only",
+   "scene": 5,
+   "reset_seed": 62002106,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.0028252795629887277
+  },
+  {
+   "model": "fb_only",
+   "scene": 6,
+   "reset_seed": 62002107,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.01973157316236327
+  },
+  {
+   "model": "fb_only",
+   "scene": 6,
+   "reset_seed": 62002107,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.02397579235436896
+  },
+  {
+   "model": "fb_only",
+   "scene": 6,
+   "reset_seed": 62002107,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.022405198752948368
+  },
+  {
+   "model": "fb_only",
+   "scene": 6,
+   "reset_seed": 62002107,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.026510954952673346
+  },
+  {
+   "model": "fb_only",
+   "scene": 6,
+   "reset_seed": 62002107,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.026894335734306007
+  },
+  {
+   "model": "fb_only",
+   "scene": 6,
+   "reset_seed": 62002107,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.026467542815261685
+  },
+  {
+   "model": "fb_only",
+   "scene": 6,
+   "reset_seed": 62002107,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.02609310087513229
+  },
+  {
+   "model": "fb_only",
+   "scene": 6,
+   "reset_seed": 62002107,
+   "code": 7,
+   "success": false,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.02121206459014461
+  },
+  {
+   "model": "fb_only",
+   "scene": 7,
+   "reset_seed": 62002108,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.03541892827006703
+  },
+  {
+   "model": "fb_only",
+   "scene": 7,
+   "reset_seed": 62002108,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.037284725918942975
+  },
+  {
+   "model": "fb_only",
+   "scene": 7,
+   "reset_seed": 62002108,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.04148540008092148
+  },
+  {
+   "model": "fb_only",
+   "scene": 7,
+   "reset_seed": 62002108,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.05133164800089136
+  },
+  {
+   "model": "fb_only",
+   "scene": 7,
+   "reset_seed": 62002108,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.0431103426269771
+  },
+  {
+   "model": "fb_only",
+   "scene": 7,
+   "reset_seed": 62002108,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.051410666731585876
+  },
+  {
+   "model": "fb_only",
+   "scene": 7,
+   "reset_seed": 62002108,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.04099175977849053
+  },
+  {
+   "model": "fb_only",
+   "scene": 7,
+   "reset_seed": 62002108,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.0388761640618476
+  },
+  {
+   "model": "fb_only",
+   "scene": 8,
+   "reset_seed": 62002109,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.015135089151086597
+  },
+  {
+   "model": "fb_only",
+   "scene": 8,
+   "reset_seed": 62002109,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.02638164014894253
+  },
+  {
+   "model": "fb_only",
+   "scene": 8,
+   "reset_seed": 62002109,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.0231465887124616
+  },
+  {
+   "model": "fb_only",
+   "scene": 8,
+   "reset_seed": 62002109,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.0421217550059468
+  },
+  {
+   "model": "fb_only",
+   "scene": 8,
+   "reset_seed": 62002109,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.036776015016220166
+  },
+  {
+   "model": "fb_only",
+   "scene": 8,
+   "reset_seed": 62002109,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.030534817151430922
+  },
+  {
+   "model": "fb_only",
+   "scene": 8,
+   "reset_seed": 62002109,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.024082586660556054
+  },
+  {
+   "model": "fb_only",
+   "scene": 8,
+   "reset_seed": 62002109,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.019627659582002348
+  },
+  {
+   "model": "fb_only",
+   "scene": 9,
+   "reset_seed": 62002110,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.004777065654798703
+  },
+  {
+   "model": "fb_only",
+   "scene": 9,
+   "reset_seed": 62002110,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.006848821038330928
+  },
+  {
+   "model": "fb_only",
+   "scene": 9,
+   "reset_seed": 62002110,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0032158173636046197
+  },
+  {
+   "model": "fb_only",
+   "scene": 9,
+   "reset_seed": 62002110,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.005071100276960899
+  },
+  {
+   "model": "fb_only",
+   "scene": 9,
+   "reset_seed": 62002110,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.010355050339302441
+  },
+  {
+   "model": "fb_only",
+   "scene": 9,
+   "reset_seed": 62002110,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0065281312291895835
+  },
+  {
+   "model": "fb_only",
+   "scene": 9,
+   "reset_seed": 62002110,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.001933369850938557
+  },
+  {
+   "model": "fb_only",
+   "scene": 9,
+   "reset_seed": 62002110,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0007194284682844239
+  },
+  {
+   "model": "fb_only",
+   "scene": 10,
+   "reset_seed": 62002111,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.0468642318489436
+  },
+  {
+   "model": "fb_only",
+   "scene": 10,
+   "reset_seed": 62002111,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.05188296197925989
+  },
+  {
+   "model": "fb_only",
+   "scene": 10,
+   "reset_seed": 62002111,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.05402487956982251
+  },
+  {
+   "model": "fb_only",
+   "scene": 10,
+   "reset_seed": 62002111,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.05921611152205422
+  },
+  {
+   "model": "fb_only",
+   "scene": 10,
+   "reset_seed": 62002111,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.05892447616784222
+  },
+  {
+   "model": "fb_only",
+   "scene": 10,
+   "reset_seed": 62002111,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.06339888165442388
+  },
+  {
+   "model": "fb_only",
+   "scene": 10,
+   "reset_seed": 62002111,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.05581568432595086
+  },
+  {
+   "model": "fb_only",
+   "scene": 10,
+   "reset_seed": 62002111,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.054888449128081836
+  },
+  {
+   "model": "fb_only",
+   "scene": 11,
+   "reset_seed": 62002112,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.03778229621846773
+  },
+  {
+   "model": "fb_only",
+   "scene": 11,
+   "reset_seed": 62002112,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.03757116362570717
+  },
+  {
+   "model": "fb_only",
+   "scene": 11,
+   "reset_seed": 62002112,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.036094368351267614
+  },
+  {
+   "model": "fb_only",
+   "scene": 11,
+   "reset_seed": 62002112,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.05468850899778313
+  },
+  {
+   "model": "fb_only",
+   "scene": 11,
+   "reset_seed": 62002112,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.04729128513770913
+  },
+  {
+   "model": "fb_only",
+   "scene": 11,
+   "reset_seed": 62002112,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.05102485286599129
+  },
+  {
+   "model": "fb_only",
+   "scene": 11,
+   "reset_seed": 62002112,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.05130417766567075
+  },
+  {
+   "model": "fb_only",
+   "scene": 11,
+   "reset_seed": 62002112,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.03461302087907192
+  },
+  {
+   "model": "fb_only",
+   "scene": 12,
+   "reset_seed": 62002113,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.054566396649325895
+  },
+  {
+   "model": "fb_only",
+   "scene": 12,
+   "reset_seed": 62002113,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.06202864142677421
+  },
+  {
+   "model": "fb_only",
+   "scene": 12,
+   "reset_seed": 62002113,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.05531336547534671
+  },
+  {
+   "model": "fb_only",
+   "scene": 12,
+   "reset_seed": 62002113,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.06207347161721349
+  },
+  {
+   "model": "fb_only",
+   "scene": 12,
+   "reset_seed": 62002113,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.060480797923528416
+  },
+  {
+   "model": "fb_only",
+   "scene": 12,
+   "reset_seed": 62002113,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.06076871977686881
+  },
+  {
+   "model": "fb_only",
+   "scene": 12,
+   "reset_seed": 62002113,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.05952593136715556
+  },
+  {
+   "model": "fb_only",
+   "scene": 12,
+   "reset_seed": 62002113,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.05721334503221917
+  },
+  {
+   "model": "fb_only",
+   "scene": 13,
+   "reset_seed": 62002114,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.008488025962011843
+  },
+  {
+   "model": "fb_only",
+   "scene": 13,
+   "reset_seed": 62002114,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.00718903536005735
+  },
+  {
+   "model": "fb_only",
+   "scene": 13,
+   "reset_seed": 62002114,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.010584398031697648
+  },
+  {
+   "model": "fb_only",
+   "scene": 13,
+   "reset_seed": 62002114,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0056588616019710054
+  },
+  {
+   "model": "fb_only",
+   "scene": 13,
+   "reset_seed": 62002114,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.005241533711509875
+  },
+  {
+   "model": "fb_only",
+   "scene": 13,
+   "reset_seed": 62002114,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.00930610817807122
+  },
+  {
+   "model": "fb_only",
+   "scene": 13,
+   "reset_seed": 62002114,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.007837490323532896
+  },
+  {
+   "model": "fb_only",
+   "scene": 13,
+   "reset_seed": 62002114,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.010294219634089634
+  },
+  {
+   "model": "fb_only",
+   "scene": 14,
+   "reset_seed": 62002115,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.01232570015510304
+  },
+  {
+   "model": "fb_only",
+   "scene": 14,
+   "reset_seed": 62002115,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.021983653858211827
+  },
+  {
+   "model": "fb_only",
+   "scene": 14,
+   "reset_seed": 62002115,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03851611176469816
+  },
+  {
+   "model": "fb_only",
+   "scene": 14,
+   "reset_seed": 62002115,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05148834954967034
+  },
+  {
+   "model": "fb_only",
+   "scene": 14,
+   "reset_seed": 62002115,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03843579498590201
+  },
+  {
+   "model": "fb_only",
+   "scene": 14,
+   "reset_seed": 62002115,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.049317469034028706
+  },
+  {
+   "model": "fb_only",
+   "scene": 14,
+   "reset_seed": 62002115,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.042786093055796226
+  },
+  {
+   "model": "fb_only",
+   "scene": 14,
+   "reset_seed": 62002115,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03129199390113706
+  },
+  {
+   "model": "fb_only",
+   "scene": 15,
+   "reset_seed": 62002116,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.05870372296529537
+  },
+  {
+   "model": "fb_only",
+   "scene": 15,
+   "reset_seed": 62002116,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.057968880232491395
+  },
+  {
+   "model": "fb_only",
+   "scene": 15,
+   "reset_seed": 62002116,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.05819970235100287
+  },
+  {
+   "model": "fb_only",
+   "scene": 15,
+   "reset_seed": 62002116,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.0686329556073009
+  },
+  {
+   "model": "fb_only",
+   "scene": 15,
+   "reset_seed": 62002116,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.06429871980052887
+  },
+  {
+   "model": "fb_only",
+   "scene": 15,
+   "reset_seed": 62002116,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.06451861447074456
+  },
+  {
+   "model": "fb_only",
+   "scene": 15,
+   "reset_seed": 62002116,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.060497890293782414
+  },
+  {
+   "model": "fb_only",
+   "scene": 15,
+   "reset_seed": 62002116,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.05835146201214912
+  },
+  {
+   "model": "fb_only",
+   "scene": 16,
+   "reset_seed": 62002117,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": -0.0030740923289848746
+  },
+  {
+   "model": "fb_only",
+   "scene": 16,
+   "reset_seed": 62002117,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.005331131868517083
+  },
+  {
+   "model": "fb_only",
+   "scene": 16,
+   "reset_seed": 62002117,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.0020863603752940825
+  },
+  {
+   "model": "fb_only",
+   "scene": 16,
+   "reset_seed": 62002117,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.006976338268570249
+  },
+  {
+   "model": "fb_only",
+   "scene": 16,
+   "reset_seed": 62002117,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.006922193875501666
+  },
+  {
+   "model": "fb_only",
+   "scene": 16,
+   "reset_seed": 62002117,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.012180362426386298
+  },
+  {
+   "model": "fb_only",
+   "scene": 16,
+   "reset_seed": 62002117,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": -0.003689084923622078
+  },
+  {
+   "model": "fb_only",
+   "scene": 16,
+   "reset_seed": 62002117,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0094267728323921
+  },
+  {
+   "model": "fb_only",
+   "scene": 17,
+   "reset_seed": 62002118,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03336677710628102
+  },
+  {
+   "model": "fb_only",
+   "scene": 17,
+   "reset_seed": 62002118,
+   "code": 1,
+   "success": false,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05877740908869162
+  },
+  {
+   "model": "fb_only",
+   "scene": 17,
+   "reset_seed": 62002118,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05144738434800047
+  },
+  {
+   "model": "fb_only",
+   "scene": 17,
+   "reset_seed": 62002118,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05775658095891326
+  },
+  {
+   "model": "fb_only",
+   "scene": 17,
+   "reset_seed": 62002118,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.050362304019346854
+  },
+  {
+   "model": "fb_only",
+   "scene": 17,
+   "reset_seed": 62002118,
+   "code": 5,
+   "success": false,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.060203031304363115
+  },
+  {
+   "model": "fb_only",
+   "scene": 17,
+   "reset_seed": 62002118,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0521002065367673
+  },
+  {
+   "model": "fb_only",
+   "scene": 17,
+   "reset_seed": 62002118,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04965598058445452
+  },
+  {
+   "model": "fb_only",
+   "scene": 18,
+   "reset_seed": 62002119,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.035933032453712724
+  },
+  {
+   "model": "fb_only",
+   "scene": 18,
+   "reset_seed": 62002119,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04240886911054472
+  },
+  {
+   "model": "fb_only",
+   "scene": 18,
+   "reset_seed": 62002119,
+   "code": 2,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 18,
+   "reset_seed": 62002119,
+   "code": 3,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 18,
+   "reset_seed": 62002119,
+   "code": 4,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 18,
+   "reset_seed": 62002119,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05686766827908826
+  },
+  {
+   "model": "fb_only",
+   "scene": 18,
+   "reset_seed": 62002119,
+   "code": 6,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 18,
+   "reset_seed": 62002119,
+   "code": 7,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 19,
+   "reset_seed": 62002120,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.04199876651548773
+  },
+  {
+   "model": "fb_only",
+   "scene": 19,
+   "reset_seed": 62002120,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.04733920865345365
+  },
+  {
+   "model": "fb_only",
+   "scene": 19,
+   "reset_seed": 62002120,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.04187803939265162
+  },
+  {
+   "model": "fb_only",
+   "scene": 19,
+   "reset_seed": 62002120,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.04262568867472905
+  },
+  {
+   "model": "fb_only",
+   "scene": 19,
+   "reset_seed": 62002120,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.04458341307594482
+  },
+  {
+   "model": "fb_only",
+   "scene": 19,
+   "reset_seed": 62002120,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.04538929672005559
+  },
+  {
+   "model": "fb_only",
+   "scene": 19,
+   "reset_seed": 62002120,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.04276745831564936
+  },
+  {
+   "model": "fb_only",
+   "scene": 19,
+   "reset_seed": 62002120,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.043578905165736995
+  },
+  {
+   "model": "fb_only",
+   "scene": 20,
+   "reset_seed": 62002121,
+   "code": 0,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 20,
+   "reset_seed": 62002121,
+   "code": 1,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 20,
+   "reset_seed": 62002121,
+   "code": 2,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 20,
+   "reset_seed": 62002121,
+   "code": 3,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 20,
+   "reset_seed": 62002121,
+   "code": 4,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 20,
+   "reset_seed": 62002121,
+   "code": 5,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 20,
+   "reset_seed": 62002121,
+   "code": 6,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 20,
+   "reset_seed": 62002121,
+   "code": 7,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 21,
+   "reset_seed": 62002122,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.004926037805561697
+  },
+  {
+   "model": "fb_only",
+   "scene": 21,
+   "reset_seed": 62002122,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.006814403420593627
+  },
+  {
+   "model": "fb_only",
+   "scene": 21,
+   "reset_seed": 62002122,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.007950553879041512
+  },
+  {
+   "model": "fb_only",
+   "scene": 21,
+   "reset_seed": 62002122,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.013900045897993598
+  },
+  {
+   "model": "fb_only",
+   "scene": 21,
+   "reset_seed": 62002122,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.013064918452206973
+  },
+  {
+   "model": "fb_only",
+   "scene": 21,
+   "reset_seed": 62002122,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.009738672027945018
+  },
+  {
+   "model": "fb_only",
+   "scene": 21,
+   "reset_seed": 62002122,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.0071128560033477724
+  },
+  {
+   "model": "fb_only",
+   "scene": 21,
+   "reset_seed": 62002122,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0009846510244382774
+  },
+  {
+   "model": "fb_only",
+   "scene": 22,
+   "reset_seed": 62002123,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0021043571331846407
+  },
+  {
+   "model": "fb_only",
+   "scene": 22,
+   "reset_seed": 62002123,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.014540879106856228
+  },
+  {
+   "model": "fb_only",
+   "scene": 22,
+   "reset_seed": 62002123,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.012356757096056508
+  },
+  {
+   "model": "fb_only",
+   "scene": 22,
+   "reset_seed": 62002123,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.013186131689825163
+  },
+  {
+   "model": "fb_only",
+   "scene": 22,
+   "reset_seed": 62002123,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0028400034880312675
+  },
+  {
+   "model": "fb_only",
+   "scene": 22,
+   "reset_seed": 62002123,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.007222358716083673
+  },
+  {
+   "model": "fb_only",
+   "scene": 22,
+   "reset_seed": 62002123,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.008807817956093993
+  },
+  {
+   "model": "fb_only",
+   "scene": 22,
+   "reset_seed": 62002123,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.006075408584567523
+  },
+  {
+   "model": "fb_only",
+   "scene": 23,
+   "reset_seed": 62002124,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.009067790419929774
+  },
+  {
+   "model": "fb_only",
+   "scene": 23,
+   "reset_seed": 62002124,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.009480678074813223
+  },
+  {
+   "model": "fb_only",
+   "scene": 23,
+   "reset_seed": 62002124,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.009062249074786245
+  },
+  {
+   "model": "fb_only",
+   "scene": 23,
+   "reset_seed": 62002124,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.008420128124976936
+  },
+  {
+   "model": "fb_only",
+   "scene": 23,
+   "reset_seed": 62002124,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.006462793928156153
+  },
+  {
+   "model": "fb_only",
+   "scene": 23,
+   "reset_seed": 62002124,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.004624357408953522
+  },
+  {
+   "model": "fb_only",
+   "scene": 23,
+   "reset_seed": 62002124,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.00847120169680371
+  },
+  {
+   "model": "fb_only",
+   "scene": 23,
+   "reset_seed": 62002124,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.007926168613440716
+  },
+  {
+   "model": "fb_only",
+   "scene": 24,
+   "reset_seed": 62002125,
+   "code": 0,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 24,
+   "reset_seed": 62002125,
+   "code": 1,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 24,
+   "reset_seed": 62002125,
+   "code": 2,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 24,
+   "reset_seed": 62002125,
+   "code": 3,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 24,
+   "reset_seed": 62002125,
+   "code": 4,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 24,
+   "reset_seed": 62002125,
+   "code": 5,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 24,
+   "reset_seed": 62002125,
+   "code": 6,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 24,
+   "reset_seed": 62002125,
+   "code": 7,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 25,
+   "reset_seed": 62002126,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.06034134085720098
+  },
+  {
+   "model": "fb_only",
+   "scene": 25,
+   "reset_seed": 62002126,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.07496227300766697
+  },
+  {
+   "model": "fb_only",
+   "scene": 25,
+   "reset_seed": 62002126,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.06962267068793147
+  },
+  {
+   "model": "fb_only",
+   "scene": 25,
+   "reset_seed": 62002126,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.050561752788286486
+  },
+  {
+   "model": "fb_only",
+   "scene": 25,
+   "reset_seed": 62002126,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.06518480144754434
+  },
+  {
+   "model": "fb_only",
+   "scene": 25,
+   "reset_seed": 62002126,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.07024537370557468
+  },
+  {
+   "model": "fb_only",
+   "scene": 25,
+   "reset_seed": 62002126,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.05269942869996701
+  },
+  {
+   "model": "fb_only",
+   "scene": 25,
+   "reset_seed": 62002126,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.0705375755468911
+  },
+  {
+   "model": "fb_only",
+   "scene": 26,
+   "reset_seed": 62002127,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.011555494702012835
+  },
+  {
+   "model": "fb_only",
+   "scene": 26,
+   "reset_seed": 62002127,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.01818800206789453
+  },
+  {
+   "model": "fb_only",
+   "scene": 26,
+   "reset_seed": 62002127,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.02408431924548982
+  },
+  {
+   "model": "fb_only",
+   "scene": 26,
+   "reset_seed": 62002127,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.026982445287412005
+  },
+  {
+   "model": "fb_only",
+   "scene": 26,
+   "reset_seed": 62002127,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0158023277040076
+  },
+  {
+   "model": "fb_only",
+   "scene": 26,
+   "reset_seed": 62002127,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.028210664457675155
+  },
+  {
+   "model": "fb_only",
+   "scene": 26,
+   "reset_seed": 62002127,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.018749317419306397
+  },
+  {
+   "model": "fb_only",
+   "scene": 26,
+   "reset_seed": 62002127,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.02268527771214562
+  },
+  {
+   "model": "fb_only",
+   "scene": 27,
+   "reset_seed": 62002128,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.029145649891745805
+  },
+  {
+   "model": "fb_only",
+   "scene": 27,
+   "reset_seed": 62002128,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.03478727917896826
+  },
+  {
+   "model": "fb_only",
+   "scene": 27,
+   "reset_seed": 62002128,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.033445969163510385
+  },
+  {
+   "model": "fb_only",
+   "scene": 27,
+   "reset_seed": 62002128,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.030188539511456353
+  },
+  {
+   "model": "fb_only",
+   "scene": 27,
+   "reset_seed": 62002128,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.03601834230467782
+  },
+  {
+   "model": "fb_only",
+   "scene": 27,
+   "reset_seed": 62002128,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.033852621106655545
+  },
+  {
+   "model": "fb_only",
+   "scene": 27,
+   "reset_seed": 62002128,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.028754317870995534
+  },
+  {
+   "model": "fb_only",
+   "scene": 27,
+   "reset_seed": 62002128,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.034545290933864846
+  },
+  {
+   "model": "fb_only",
+   "scene": 28,
+   "reset_seed": 62002129,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.011494658721271577
+  },
+  {
+   "model": "fb_only",
+   "scene": 28,
+   "reset_seed": 62002129,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.012170602466062379
+  },
+  {
+   "model": "fb_only",
+   "scene": 28,
+   "reset_seed": 62002129,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.011574769027606971
+  },
+  {
+   "model": "fb_only",
+   "scene": 28,
+   "reset_seed": 62002129,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.022221864148018994
+  },
+  {
+   "model": "fb_only",
+   "scene": 28,
+   "reset_seed": 62002129,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.016413797069125317
+  },
+  {
+   "model": "fb_only",
+   "scene": 28,
+   "reset_seed": 62002129,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.01698929563708218
+  },
+  {
+   "model": "fb_only",
+   "scene": 28,
+   "reset_seed": 62002129,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.01136891033011942
+  },
+  {
+   "model": "fb_only",
+   "scene": 28,
+   "reset_seed": 62002129,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.009790439756528845
+  },
+  {
+   "model": "fb_only",
+   "scene": 29,
+   "reset_seed": 62002130,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.006792174418510937
+  },
+  {
+   "model": "fb_only",
+   "scene": 29,
+   "reset_seed": 62002130,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.007563079885734369
+  },
+  {
+   "model": "fb_only",
+   "scene": 29,
+   "reset_seed": 62002130,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.008193406681346655
+  },
+  {
+   "model": "fb_only",
+   "scene": 29,
+   "reset_seed": 62002130,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.011086757785994886
+  },
+  {
+   "model": "fb_only",
+   "scene": 29,
+   "reset_seed": 62002130,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.00860936030878224
+  },
+  {
+   "model": "fb_only",
+   "scene": 29,
+   "reset_seed": 62002130,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.007199045623550633
+  },
+  {
+   "model": "fb_only",
+   "scene": 29,
+   "reset_seed": 62002130,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.004259664578402384
+  },
+  {
+   "model": "fb_only",
+   "scene": 29,
+   "reset_seed": 62002130,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.006400849775580951
+  },
+  {
+   "model": "fb_only",
+   "scene": 30,
+   "reset_seed": 62002131,
+   "code": 0,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 30,
+   "reset_seed": 62002131,
+   "code": 1,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 30,
+   "reset_seed": 62002131,
+   "code": 2,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 30,
+   "reset_seed": 62002131,
+   "code": 3,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 30,
+   "reset_seed": 62002131,
+   "code": 4,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 30,
+   "reset_seed": 62002131,
+   "code": 5,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 30,
+   "reset_seed": 62002131,
+   "code": 6,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 30,
+   "reset_seed": 62002131,
+   "code": 7,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 31,
+   "reset_seed": 62002132,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.030978253552796715
+  },
+  {
+   "model": "fb_only",
+   "scene": 31,
+   "reset_seed": 62002132,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03193162706919545
+  },
+  {
+   "model": "fb_only",
+   "scene": 31,
+   "reset_seed": 62002132,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.031805992324402066
+  },
+  {
+   "model": "fb_only",
+   "scene": 31,
+   "reset_seed": 62002132,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04173456178743317
+  },
+  {
+   "model": "fb_only",
+   "scene": 31,
+   "reset_seed": 62002132,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03474946631986366
+  },
+  {
+   "model": "fb_only",
+   "scene": 31,
+   "reset_seed": 62002132,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03763456817869233
+  },
+  {
+   "model": "fb_only",
+   "scene": 31,
+   "reset_seed": 62002132,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03675068598862221
+  },
+  {
+   "model": "fb_only",
+   "scene": 31,
+   "reset_seed": 62002132,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03249919306898196
+  },
+  {
+   "model": "fb_only",
+   "scene": 32,
+   "reset_seed": 62002133,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04654462135161006
+  },
+  {
+   "model": "fb_only",
+   "scene": 32,
+   "reset_seed": 62002133,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.053497463271816426
+  },
+  {
+   "model": "fb_only",
+   "scene": 32,
+   "reset_seed": 62002133,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.048674915260245775
+  },
+  {
+   "model": "fb_only",
+   "scene": 32,
+   "reset_seed": 62002133,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.048266014233903996
+  },
+  {
+   "model": "fb_only",
+   "scene": 32,
+   "reset_seed": 62002133,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04687490711242183
+  },
+  {
+   "model": "fb_only",
+   "scene": 32,
+   "reset_seed": 62002133,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.050792920846171326
+  },
+  {
+   "model": "fb_only",
+   "scene": 32,
+   "reset_seed": 62002133,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04363400588172986
+  },
+  {
+   "model": "fb_only",
+   "scene": 32,
+   "reset_seed": 62002133,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.056103144164566555
+  },
+  {
+   "model": "fb_only",
+   "scene": 33,
+   "reset_seed": 62002134,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.07177636091090099
+  },
+  {
+   "model": "fb_only",
+   "scene": 33,
+   "reset_seed": 62002134,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.07265548644812242
+  },
+  {
+   "model": "fb_only",
+   "scene": 33,
+   "reset_seed": 62002134,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.06997849415337677
+  },
+  {
+   "model": "fb_only",
+   "scene": 33,
+   "reset_seed": 62002134,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.07476894098748779
+  },
+  {
+   "model": "fb_only",
+   "scene": 33,
+   "reset_seed": 62002134,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.07532633908404043
+  },
+  {
+   "model": "fb_only",
+   "scene": 33,
+   "reset_seed": 62002134,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.0783542796693559
+  },
+  {
+   "model": "fb_only",
+   "scene": 33,
+   "reset_seed": 62002134,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.07294563828849136
+  },
+  {
+   "model": "fb_only",
+   "scene": 33,
+   "reset_seed": 62002134,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.06581449156522097
+  },
+  {
+   "model": "fb_only",
+   "scene": 34,
+   "reset_seed": 62002135,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.028048375829999195
+  },
+  {
+   "model": "fb_only",
+   "scene": 34,
+   "reset_seed": 62002135,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03660293341690812
+  },
+  {
+   "model": "fb_only",
+   "scene": 34,
+   "reset_seed": 62002135,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.029458061753406577
+  },
+  {
+   "model": "fb_only",
+   "scene": 34,
+   "reset_seed": 62002135,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04419868495754864
+  },
+  {
+   "model": "fb_only",
+   "scene": 34,
+   "reset_seed": 62002135,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03655230794625024
+  },
+  {
+   "model": "fb_only",
+   "scene": 34,
+   "reset_seed": 62002135,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03796823731739995
+  },
+  {
+   "model": "fb_only",
+   "scene": 34,
+   "reset_seed": 62002135,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03814729126366281
+  },
+  {
+   "model": "fb_only",
+   "scene": 34,
+   "reset_seed": 62002135,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.02843373598133061
+  },
+  {
+   "model": "fb_only",
+   "scene": 35,
+   "reset_seed": 62002136,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.0077710592553069105
+  },
+  {
+   "model": "fb_only",
+   "scene": 35,
+   "reset_seed": 62002136,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.011224301134332024
+  },
+  {
+   "model": "fb_only",
+   "scene": 35,
+   "reset_seed": 62002136,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.008890273365760386
+  },
+  {
+   "model": "fb_only",
+   "scene": 35,
+   "reset_seed": 62002136,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.006061613193860931
+  },
+  {
+   "model": "fb_only",
+   "scene": 35,
+   "reset_seed": 62002136,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.014514898475541342
+  },
+  {
+   "model": "fb_only",
+   "scene": 35,
+   "reset_seed": 62002136,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.009079160897250513
+  },
+  {
+   "model": "fb_only",
+   "scene": 35,
+   "reset_seed": 62002136,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.009006989161113348
+  },
+  {
+   "model": "fb_only",
+   "scene": 35,
+   "reset_seed": 62002136,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.011787173025299726
+  },
+  {
+   "model": "fb_only",
+   "scene": 36,
+   "reset_seed": 62002137,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.026535958347208323
+  },
+  {
+   "model": "fb_only",
+   "scene": 36,
+   "reset_seed": 62002137,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.10019056127219074
+  },
+  {
+   "model": "fb_only",
+   "scene": 36,
+   "reset_seed": 62002137,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.05981364139571519
+  },
+  {
+   "model": "fb_only",
+   "scene": 36,
+   "reset_seed": 62002137,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.024269730285128528
+  },
+  {
+   "model": "fb_only",
+   "scene": 36,
+   "reset_seed": 62002137,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.038224046119072604
+  },
+  {
+   "model": "fb_only",
+   "scene": 36,
+   "reset_seed": 62002137,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.10382218484879702
+  },
+  {
+   "model": "fb_only",
+   "scene": 36,
+   "reset_seed": 62002137,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.07710361030889333
+  },
+  {
+   "model": "fb_only",
+   "scene": 36,
+   "reset_seed": 62002137,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.0941086383223395
+  },
+  {
+   "model": "fb_only",
+   "scene": 37,
+   "reset_seed": 62002138,
+   "code": 0,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 37,
+   "reset_seed": 62002138,
+   "code": 1,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 37,
+   "reset_seed": 62002138,
+   "code": 2,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 37,
+   "reset_seed": 62002138,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.03548602353214882
+  },
+  {
+   "model": "fb_only",
+   "scene": 37,
+   "reset_seed": 62002138,
+   "code": 4,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 37,
+   "reset_seed": 62002138,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.02996723577977797
+  },
+  {
+   "model": "fb_only",
+   "scene": 37,
+   "reset_seed": 62002138,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.02798042060914725
+  },
+  {
+   "model": "fb_only",
+   "scene": 37,
+   "reset_seed": 62002138,
+   "code": 7,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 38,
+   "reset_seed": 62002139,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.007017859307983857
+  },
+  {
+   "model": "fb_only",
+   "scene": 38,
+   "reset_seed": 62002139,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.027450828184943616
+  },
+  {
+   "model": "fb_only",
+   "scene": 38,
+   "reset_seed": 62002139,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.021613703786609508
+  },
+  {
+   "model": "fb_only",
+   "scene": 38,
+   "reset_seed": 62002139,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.009696117932674754
+  },
+  {
+   "model": "fb_only",
+   "scene": 38,
+   "reset_seed": 62002139,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.027302724923533916
+  },
+  {
+   "model": "fb_only",
+   "scene": 38,
+   "reset_seed": 62002139,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": -0.0002286548156859216
+  },
+  {
+   "model": "fb_only",
+   "scene": 38,
+   "reset_seed": 62002139,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.006597919160193579
+  },
+  {
+   "model": "fb_only",
+   "scene": 38,
+   "reset_seed": 62002139,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.019941944313186143
+  },
+  {
+   "model": "fb_only",
+   "scene": 39,
+   "reset_seed": 62002140,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05453713093278329
+  },
+  {
+   "model": "fb_only",
+   "scene": 39,
+   "reset_seed": 62002140,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05561253702467416
+  },
+  {
+   "model": "fb_only",
+   "scene": 39,
+   "reset_seed": 62002140,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05434638165303065
+  },
+  {
+   "model": "fb_only",
+   "scene": 39,
+   "reset_seed": 62002140,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06011837660698728
+  },
+  {
+   "model": "fb_only",
+   "scene": 39,
+   "reset_seed": 62002140,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05832518203335827
+  },
+  {
+   "model": "fb_only",
+   "scene": 39,
+   "reset_seed": 62002140,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05731226449435219
+  },
+  {
+   "model": "fb_only",
+   "scene": 39,
+   "reset_seed": 62002140,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05533003134764253
+  },
+  {
+   "model": "fb_only",
+   "scene": 39,
+   "reset_seed": 62002140,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05135978186859182
+  },
+  {
+   "model": "fb_only",
+   "scene": 40,
+   "reset_seed": 62002141,
+   "code": 0,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 40,
+   "reset_seed": 62002141,
+   "code": 1,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 40,
+   "reset_seed": 62002141,
+   "code": 2,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 40,
+   "reset_seed": 62002141,
+   "code": 3,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 40,
+   "reset_seed": 62002141,
+   "code": 4,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 40,
+   "reset_seed": 62002141,
+   "code": 5,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 40,
+   "reset_seed": 62002141,
+   "code": 6,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 40,
+   "reset_seed": 62002141,
+   "code": 7,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 41,
+   "reset_seed": 62002142,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.01644900272827601
+  },
+  {
+   "model": "fb_only",
+   "scene": 41,
+   "reset_seed": 62002142,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.04859553365802199
+  },
+  {
+   "model": "fb_only",
+   "scene": 41,
+   "reset_seed": 62002142,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.041384542859545966
+  },
+  {
+   "model": "fb_only",
+   "scene": 41,
+   "reset_seed": 62002142,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.05725572819605147
+  },
+  {
+   "model": "fb_only",
+   "scene": 41,
+   "reset_seed": 62002142,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.038068539569232854
+  },
+  {
+   "model": "fb_only",
+   "scene": 41,
+   "reset_seed": 62002142,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.05307095025181113
+  },
+  {
+   "model": "fb_only",
+   "scene": 41,
+   "reset_seed": 62002142,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.04974209265999279
+  },
+  {
+   "model": "fb_only",
+   "scene": 41,
+   "reset_seed": 62002142,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.05114864163280875
+  },
+  {
+   "model": "fb_only",
+   "scene": 42,
+   "reset_seed": 62002143,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.029348374751575222
+  },
+  {
+   "model": "fb_only",
+   "scene": 42,
+   "reset_seed": 62002143,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03395233395141762
+  },
+  {
+   "model": "fb_only",
+   "scene": 42,
+   "reset_seed": 62002143,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.030672398659990406
+  },
+  {
+   "model": "fb_only",
+   "scene": 42,
+   "reset_seed": 62002143,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03380685229507651
+  },
+  {
+   "model": "fb_only",
+   "scene": 42,
+   "reset_seed": 62002143,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03586086628162607
+  },
+  {
+   "model": "fb_only",
+   "scene": 42,
+   "reset_seed": 62002143,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.028529593694192605
+  },
+  {
+   "model": "fb_only",
+   "scene": 42,
+   "reset_seed": 62002143,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.031112051154812647
+  },
+  {
+   "model": "fb_only",
+   "scene": 42,
+   "reset_seed": 62002143,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.028375262302859392
+  },
+  {
+   "model": "fb_only",
+   "scene": 43,
+   "reset_seed": 62002144,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.08321691834183556
+  },
+  {
+   "model": "fb_only",
+   "scene": 43,
+   "reset_seed": 62002144,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.08671586167922339
+  },
+  {
+   "model": "fb_only",
+   "scene": 43,
+   "reset_seed": 62002144,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.07969833372090042
+  },
+  {
+   "model": "fb_only",
+   "scene": 43,
+   "reset_seed": 62002144,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.077314788172424
+  },
+  {
+   "model": "fb_only",
+   "scene": 43,
+   "reset_seed": 62002144,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.09096964224763782
+  },
+  {
+   "model": "fb_only",
+   "scene": 43,
+   "reset_seed": 62002144,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.07895420209921122
+  },
+  {
+   "model": "fb_only",
+   "scene": 43,
+   "reset_seed": 62002144,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.07911795007009018
+  },
+  {
+   "model": "fb_only",
+   "scene": 43,
+   "reset_seed": 62002144,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.08055442837641087
+  },
+  {
+   "model": "fb_only",
+   "scene": 44,
+   "reset_seed": 62002145,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.00916128143893272
+  },
+  {
+   "model": "fb_only",
+   "scene": 44,
+   "reset_seed": 62002145,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.024413640969977078
+  },
+  {
+   "model": "fb_only",
+   "scene": 44,
+   "reset_seed": 62002145,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.01367775901405145
+  },
+  {
+   "model": "fb_only",
+   "scene": 44,
+   "reset_seed": 62002145,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.01319283279503095
+  },
+  {
+   "model": "fb_only",
+   "scene": 44,
+   "reset_seed": 62002145,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.018821223042936177
+  },
+  {
+   "model": "fb_only",
+   "scene": 44,
+   "reset_seed": 62002145,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.022181415729650482
+  },
+  {
+   "model": "fb_only",
+   "scene": 44,
+   "reset_seed": 62002145,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.011393582603820038
+  },
+  {
+   "model": "fb_only",
+   "scene": 44,
+   "reset_seed": 62002145,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.012202303750004782
+  },
+  {
+   "model": "fb_only",
+   "scene": 45,
+   "reset_seed": 62002146,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.03757076772151043
+  },
+  {
+   "model": "fb_only",
+   "scene": 45,
+   "reset_seed": 62002146,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.051165946036989214
+  },
+  {
+   "model": "fb_only",
+   "scene": 45,
+   "reset_seed": 62002146,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.0420723877616636
+  },
+  {
+   "model": "fb_only",
+   "scene": 45,
+   "reset_seed": 62002146,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.04833877069489542
+  },
+  {
+   "model": "fb_only",
+   "scene": 45,
+   "reset_seed": 62002146,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.04673334397958945
+  },
+  {
+   "model": "fb_only",
+   "scene": 45,
+   "reset_seed": 62002146,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.05111107771107629
+  },
+  {
+   "model": "fb_only",
+   "scene": 45,
+   "reset_seed": 62002146,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.04313058666165946
+  },
+  {
+   "model": "fb_only",
+   "scene": 45,
+   "reset_seed": 62002146,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.04503916255516914
+  },
+  {
+   "model": "fb_only",
+   "scene": 46,
+   "reset_seed": 62002147,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.017165118675291274
+  },
+  {
+   "model": "fb_only",
+   "scene": 46,
+   "reset_seed": 62002147,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": -0.004212128370633788
+  },
+  {
+   "model": "fb_only",
+   "scene": 46,
+   "reset_seed": 62002147,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": -0.005111210821384749
+  },
+  {
+   "model": "fb_only",
+   "scene": 46,
+   "reset_seed": 62002147,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.0023012427178952786
+  },
+  {
+   "model": "fb_only",
+   "scene": 46,
+   "reset_seed": 62002147,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": -0.00576559362634866
+  },
+  {
+   "model": "fb_only",
+   "scene": 46,
+   "reset_seed": 62002147,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": -0.00221264791553186
+  },
+  {
+   "model": "fb_only",
+   "scene": 46,
+   "reset_seed": 62002147,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": -0.007302325284751622
+  },
+  {
+   "model": "fb_only",
+   "scene": 46,
+   "reset_seed": 62002147,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": -0.009147057776954818
+  },
+  {
+   "model": "fb_only",
+   "scene": 47,
+   "reset_seed": 62002148,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.008090084673955056
+  },
+  {
+   "model": "fb_only",
+   "scene": 47,
+   "reset_seed": 62002148,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.016601051954924947
+  },
+  {
+   "model": "fb_only",
+   "scene": 47,
+   "reset_seed": 62002148,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.007735697132390084
+  },
+  {
+   "model": "fb_only",
+   "scene": 47,
+   "reset_seed": 62002148,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.005851797449063825
+  },
+  {
+   "model": "fb_only",
+   "scene": 47,
+   "reset_seed": 62002148,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.01810715285415414
+  },
+  {
+   "model": "fb_only",
+   "scene": 47,
+   "reset_seed": 62002148,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.01585076919193273
+  },
+  {
+   "model": "fb_only",
+   "scene": 47,
+   "reset_seed": 62002148,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.00619063887107003
+  },
+  {
+   "model": "fb_only",
+   "scene": 47,
+   "reset_seed": 62002148,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.011562360524942243
+  },
+  {
+   "model": "fb_only",
+   "scene": 48,
+   "reset_seed": 62002149,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06910844089713294
+  },
+  {
+   "model": "fb_only",
+   "scene": 48,
+   "reset_seed": 62002149,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06799690462970268
+  },
+  {
+   "model": "fb_only",
+   "scene": 48,
+   "reset_seed": 62002149,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.051503624211296
+  },
+  {
+   "model": "fb_only",
+   "scene": 48,
+   "reset_seed": 62002149,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.07701383617614513
+  },
+  {
+   "model": "fb_only",
+   "scene": 48,
+   "reset_seed": 62002149,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06737522661689181
+  },
+  {
+   "model": "fb_only",
+   "scene": 48,
+   "reset_seed": 62002149,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06078375257495115
+  },
+  {
+   "model": "fb_only",
+   "scene": 48,
+   "reset_seed": 62002149,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06036896081411364
+  },
+  {
+   "model": "fb_only",
+   "scene": 48,
+   "reset_seed": 62002149,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06557340928644366
+  },
+  {
+   "model": "fb_only",
+   "scene": 49,
+   "reset_seed": 62002150,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.0006870775137766127
+  },
+  {
+   "model": "fb_only",
+   "scene": 49,
+   "reset_seed": 62002150,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": -0.0030350310268369876
+  },
+  {
+   "model": "fb_only",
+   "scene": 49,
+   "reset_seed": 62002150,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.009108537649466536
+  },
+  {
+   "model": "fb_only",
+   "scene": 49,
+   "reset_seed": 62002150,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": -0.006568343696348887
+  },
+  {
+   "model": "fb_only",
+   "scene": 49,
+   "reset_seed": 62002150,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.0025309803892860647
+  },
+  {
+   "model": "fb_only",
+   "scene": 49,
+   "reset_seed": 62002150,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": -0.003516289324498386
+  },
+  {
+   "model": "fb_only",
+   "scene": 49,
+   "reset_seed": 62002150,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": -0.004775497469200365
+  },
+  {
+   "model": "fb_only",
+   "scene": 49,
+   "reset_seed": 62002150,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": -0.003141964848989281
+  },
+  {
+   "model": "fb_only",
+   "scene": 50,
+   "reset_seed": 62002151,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.07436367661598176
+  },
+  {
+   "model": "fb_only",
+   "scene": 50,
+   "reset_seed": 62002151,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.09065878258556741
+  },
+  {
+   "model": "fb_only",
+   "scene": 50,
+   "reset_seed": 62002151,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.08347257773985876
+  },
+  {
+   "model": "fb_only",
+   "scene": 50,
+   "reset_seed": 62002151,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0818800603710771
+  },
+  {
+   "model": "fb_only",
+   "scene": 50,
+   "reset_seed": 62002151,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.08657102390140411
+  },
+  {
+   "model": "fb_only",
+   "scene": 50,
+   "reset_seed": 62002151,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.08146360385228027
+  },
+  {
+   "model": "fb_only",
+   "scene": 50,
+   "reset_seed": 62002151,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.07749898189415025
+  },
+  {
+   "model": "fb_only",
+   "scene": 50,
+   "reset_seed": 62002151,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0845639700712464
+  },
+  {
+   "model": "fb_only",
+   "scene": 51,
+   "reset_seed": 62002152,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06449195103992199
+  },
+  {
+   "model": "fb_only",
+   "scene": 51,
+   "reset_seed": 62002152,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.07351871170881961
+  },
+  {
+   "model": "fb_only",
+   "scene": 51,
+   "reset_seed": 62002152,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06336277911355759
+  },
+  {
+   "model": "fb_only",
+   "scene": 51,
+   "reset_seed": 62002152,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.065122472881685
+  },
+  {
+   "model": "fb_only",
+   "scene": 51,
+   "reset_seed": 62002152,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.07585541687055075
+  },
+  {
+   "model": "fb_only",
+   "scene": 51,
+   "reset_seed": 62002152,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06776695983669649
+  },
+  {
+   "model": "fb_only",
+   "scene": 51,
+   "reset_seed": 62002152,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06936884532440105
+  },
+  {
+   "model": "fb_only",
+   "scene": 51,
+   "reset_seed": 62002152,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.06991545671451606
+  },
+  {
+   "model": "fb_only",
+   "scene": 52,
+   "reset_seed": 62002153,
+   "code": 0,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 52,
+   "reset_seed": 62002153,
+   "code": 1,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 52,
+   "reset_seed": 62002153,
+   "code": 2,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 52,
+   "reset_seed": 62002153,
+   "code": 3,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 52,
+   "reset_seed": 62002153,
+   "code": 4,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 52,
+   "reset_seed": 62002153,
+   "code": 5,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 52,
+   "reset_seed": 62002153,
+   "code": 6,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 52,
+   "reset_seed": 62002153,
+   "code": 7,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 53,
+   "reset_seed": 62002154,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.0013157093396989306
+  },
+  {
+   "model": "fb_only",
+   "scene": 53,
+   "reset_seed": 62002154,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.002631120750704851
+  },
+  {
+   "model": "fb_only",
+   "scene": 53,
+   "reset_seed": 62002154,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0022830095233872063
+  },
+  {
+   "model": "fb_only",
+   "scene": 53,
+   "reset_seed": 62002154,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.0007085704807879966
+  },
+  {
+   "model": "fb_only",
+   "scene": 53,
+   "reset_seed": 62002154,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.010611361606311664
+  },
+  {
+   "model": "fb_only",
+   "scene": 53,
+   "reset_seed": 62002154,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": 0.0015760201453154997
+  },
+  {
+   "model": "fb_only",
+   "scene": 53,
+   "reset_seed": 62002154,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.004313843020764656
+  },
+  {
+   "model": "fb_only",
+   "scene": 53,
+   "reset_seed": 62002154,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0008436578845073047
+  },
+  {
+   "model": "fb_only",
+   "scene": 54,
+   "reset_seed": 62002155,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.0422647964182778
+  },
+  {
+   "model": "fb_only",
+   "scene": 54,
+   "reset_seed": 62002155,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.040118404400723603
+  },
+  {
+   "model": "fb_only",
+   "scene": 54,
+   "reset_seed": 62002155,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.044879568693529694
+  },
+  {
+   "model": "fb_only",
+   "scene": 54,
+   "reset_seed": 62002155,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.04751063728185039
+  },
+  {
+   "model": "fb_only",
+   "scene": 54,
+   "reset_seed": 62002155,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.05076927019432001
+  },
+  {
+   "model": "fb_only",
+   "scene": 54,
+   "reset_seed": 62002155,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.04548661536254117
+  },
+  {
+   "model": "fb_only",
+   "scene": 54,
+   "reset_seed": 62002155,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.044326670946331866
+  },
+  {
+   "model": "fb_only",
+   "scene": 54,
+   "reset_seed": 62002155,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.044274395359718284
+  },
+  {
+   "model": "fb_only",
+   "scene": 55,
+   "reset_seed": 62002156,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.08353526208070818
+  },
+  {
+   "model": "fb_only",
+   "scene": 55,
+   "reset_seed": 62002156,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.09532011907383148
+  },
+  {
+   "model": "fb_only",
+   "scene": 55,
+   "reset_seed": 62002156,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.08696683022086037
+  },
+  {
+   "model": "fb_only",
+   "scene": 55,
+   "reset_seed": 62002156,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.08474859529128832
+  },
+  {
+   "model": "fb_only",
+   "scene": 55,
+   "reset_seed": 62002156,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.08771416341206986
+  },
+  {
+   "model": "fb_only",
+   "scene": 55,
+   "reset_seed": 62002156,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.0858312329969424
+  },
+  {
+   "model": "fb_only",
+   "scene": 55,
+   "reset_seed": 62002156,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.08160237148174554
+  },
+  {
+   "model": "fb_only",
+   "scene": 55,
+   "reset_seed": 62002156,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "outer",
+   "mid_lateral_m": 0.08606125896887577
+  },
+  {
+   "model": "fb_only",
+   "scene": 56,
+   "reset_seed": 62002157,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0036870993058792075
+  },
+  {
+   "model": "fb_only",
+   "scene": 56,
+   "reset_seed": 62002157,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.013703212974245713
+  },
+  {
+   "model": "fb_only",
+   "scene": 56,
+   "reset_seed": 62002157,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.014338961108498085
+  },
+  {
+   "model": "fb_only",
+   "scene": 56,
+   "reset_seed": 62002157,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.017293830833821508
+  },
+  {
+   "model": "fb_only",
+   "scene": 56,
+   "reset_seed": 62002157,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.01890480712391874
+  },
+  {
+   "model": "fb_only",
+   "scene": 56,
+   "reset_seed": 62002157,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.01871161001951063
+  },
+  {
+   "model": "fb_only",
+   "scene": 56,
+   "reset_seed": 62002157,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.01909140262314636
+  },
+  {
+   "model": "fb_only",
+   "scene": 56,
+   "reset_seed": 62002157,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.008510161589549033
+  },
+  {
+   "model": "fb_only",
+   "scene": 57,
+   "reset_seed": 62002158,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.05075399750089942
+  },
+  {
+   "model": "fb_only",
+   "scene": 57,
+   "reset_seed": 62002158,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.05507992764771218
+  },
+  {
+   "model": "fb_only",
+   "scene": 57,
+   "reset_seed": 62002158,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.034990683248563414
+  },
+  {
+   "model": "fb_only",
+   "scene": 57,
+   "reset_seed": 62002158,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.02478969347128623
+  },
+  {
+   "model": "fb_only",
+   "scene": 57,
+   "reset_seed": 62002158,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.05557285312671056
+  },
+  {
+   "model": "fb_only",
+   "scene": 57,
+   "reset_seed": 62002158,
+   "code": 5,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.048763632863672246
+  },
+  {
+   "model": "fb_only",
+   "scene": 57,
+   "reset_seed": 62002158,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.041016805606883804
+  },
+  {
+   "model": "fb_only",
+   "scene": 57,
+   "reset_seed": 62002158,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.04778730807764187
+  },
+  {
+   "model": "fb_only",
+   "scene": 58,
+   "reset_seed": 62002159,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.041522778540605175
+  },
+  {
+   "model": "fb_only",
+   "scene": 58,
+   "reset_seed": 62002159,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.043294099304004297
+  },
+  {
+   "model": "fb_only",
+   "scene": 58,
+   "reset_seed": 62002159,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04883820309796799
+  },
+  {
+   "model": "fb_only",
+   "scene": 58,
+   "reset_seed": 62002159,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05092989981745473
+  },
+  {
+   "model": "fb_only",
+   "scene": 58,
+   "reset_seed": 62002159,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04917647774081637
+  },
+  {
+   "model": "fb_only",
+   "scene": 58,
+   "reset_seed": 62002159,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.052094515620159695
+  },
+  {
+   "model": "fb_only",
+   "scene": 58,
+   "reset_seed": 62002159,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04538519469808018
+  },
+  {
+   "model": "fb_only",
+   "scene": 58,
+   "reset_seed": 62002159,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04487542592803198
+  },
+  {
+   "model": "fb_only",
+   "scene": 59,
+   "reset_seed": 62002160,
+   "code": 0,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.017887715113005808
+  },
+  {
+   "model": "fb_only",
+   "scene": 59,
+   "reset_seed": 62002160,
+   "code": 1,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.030924859700848305
+  },
+  {
+   "model": "fb_only",
+   "scene": 59,
+   "reset_seed": 62002160,
+   "code": 2,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.02928412147242386
+  },
+  {
+   "model": "fb_only",
+   "scene": 59,
+   "reset_seed": 62002160,
+   "code": 3,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.0071591460912362615
+  },
+  {
+   "model": "fb_only",
+   "scene": 59,
+   "reset_seed": 62002160,
+   "code": 4,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.019973740997028595
+  },
+  {
+   "model": "fb_only",
+   "scene": 59,
+   "reset_seed": 62002160,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "outer",
+   "mid_lateral_m": 0.0394414870590441
+  },
+  {
+   "model": "fb_only",
+   "scene": 59,
+   "reset_seed": 62002160,
+   "code": 6,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.032581316973383796
+  },
+  {
+   "model": "fb_only",
+   "scene": 59,
+   "reset_seed": 62002160,
+   "code": 7,
+   "success": false,
+   "violated": true,
+   "side": "inner",
+   "mid_lateral_m": 0.02817329872729372
+  },
+  {
+   "model": "fb_only",
+   "scene": 60,
+   "reset_seed": 62002161,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04404121329288784
+  },
+  {
+   "model": "fb_only",
+   "scene": 60,
+   "reset_seed": 62002161,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0554649870387242
+  },
+  {
+   "model": "fb_only",
+   "scene": 60,
+   "reset_seed": 62002161,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0434276077995842
+  },
+  {
+   "model": "fb_only",
+   "scene": 60,
+   "reset_seed": 62002161,
+   "code": 3,
+   "success": false,
+   "violated": false,
+   "side": null,
+   "mid_lateral_m": null
+  },
+  {
+   "model": "fb_only",
+   "scene": 60,
+   "reset_seed": 62002161,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05142104452295297
+  },
+  {
+   "model": "fb_only",
+   "scene": 60,
+   "reset_seed": 62002161,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04233556802670629
+  },
+  {
+   "model": "fb_only",
+   "scene": 60,
+   "reset_seed": 62002161,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04191466778719015
+  },
+  {
+   "model": "fb_only",
+   "scene": 60,
+   "reset_seed": 62002161,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.05150160450654671
+  },
+  {
+   "model": "fb_only",
+   "scene": 61,
+   "reset_seed": 62002162,
+   "code": 0,
+   "success": false,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.026314055635833684
+  },
+  {
+   "model": "fb_only",
+   "scene": 61,
+   "reset_seed": 62002162,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0266497779419964
+  },
+  {
+   "model": "fb_only",
+   "scene": 61,
+   "reset_seed": 62002162,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.030760742905007826
+  },
+  {
+   "model": "fb_only",
+   "scene": 61,
+   "reset_seed": 62002162,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04057856164852179
+  },
+  {
+   "model": "fb_only",
+   "scene": 61,
+   "reset_seed": 62002162,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.033455341717326496
+  },
+  {
+   "model": "fb_only",
+   "scene": 61,
+   "reset_seed": 62002162,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.033846783613541764
+  },
+  {
+   "model": "fb_only",
+   "scene": 61,
+   "reset_seed": 62002162,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.0279223686280367
+  },
+  {
+   "model": "fb_only",
+   "scene": 61,
+   "reset_seed": 62002162,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.028403490624742084
+  },
+  {
+   "model": "fb_only",
+   "scene": 62,
+   "reset_seed": 62002163,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.07481273092269632
+  },
+  {
+   "model": "fb_only",
+   "scene": 62,
+   "reset_seed": 62002163,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.08689571744594723
+  },
+  {
+   "model": "fb_only",
+   "scene": 62,
+   "reset_seed": 62002163,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.08233638624271666
+  },
+  {
+   "model": "fb_only",
+   "scene": 62,
+   "reset_seed": 62002163,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.08640972825658569
+  },
+  {
+   "model": "fb_only",
+   "scene": 62,
+   "reset_seed": 62002163,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.08713520607978298
+  },
+  {
+   "model": "fb_only",
+   "scene": 62,
+   "reset_seed": 62002163,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.08796412800600713
+  },
+  {
+   "model": "fb_only",
+   "scene": 62,
+   "reset_seed": 62002163,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.08052441441849534
+  },
+  {
+   "model": "fb_only",
+   "scene": 62,
+   "reset_seed": 62002163,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.08630647945162694
+  },
+  {
+   "model": "fb_only",
+   "scene": 63,
+   "reset_seed": 62002164,
+   "code": 0,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.007937225179088275
+  },
+  {
+   "model": "fb_only",
+   "scene": 63,
+   "reset_seed": 62002164,
+   "code": 1,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04590759709203681
+  },
+  {
+   "model": "fb_only",
+   "scene": 63,
+   "reset_seed": 62002164,
+   "code": 2,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.025440324111088403
+  },
+  {
+   "model": "fb_only",
+   "scene": 63,
+   "reset_seed": 62002164,
+   "code": 3,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.03621401816578651
+  },
+  {
+   "model": "fb_only",
+   "scene": 63,
+   "reset_seed": 62002164,
+   "code": 4,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.04986168485733641
+  },
+  {
+   "model": "fb_only",
+   "scene": 63,
+   "reset_seed": 62002164,
+   "code": 5,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.025881686586040627
+  },
+  {
+   "model": "fb_only",
+   "scene": 63,
+   "reset_seed": 62002164,
+   "code": 6,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.030800579084818935
+  },
+  {
+   "model": "fb_only",
+   "scene": 63,
+   "reset_seed": 62002164,
+   "code": 7,
+   "success": true,
+   "violated": false,
+   "side": "inner",
+   "mid_lateral_m": -0.028972482490452922
+  }
+ ]
+}

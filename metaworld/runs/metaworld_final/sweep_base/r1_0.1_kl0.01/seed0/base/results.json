@@ -1,0 +1,47 @@
+{
+  "path": "runs/sweep_base/r1_0.1_kl0.01/seed0/base/model.pt",
+  "type": "base",
+  "old_tasks": {
+    "reach": {
+      "success": 0.4,
+      "n": 50
+    },
+    "push": {
+      "success": 0.26,
+      "n": 50
+    },
+    "pick-place": {
+      "success": 0.12,
+      "n": 50
+    },
+    "door-open": {
+      "success": 0.1,
+      "n": 50
+    },
+    "drawer-open": {
+      "success": 0.8,
+      "n": 50
+    },
+    "drawer-close": {
+      "success": 0.18,
+      "n": 50
+    },
+    "button-press-topdown": {
+      "success": 0.5,
+      "n": 50
+    },
+    "peg-insert-side": {
+      "success": 0.06,
+      "n": 50
+    },
+    "window-open": {
+      "success": 0.72,
+      "n": 50
+    },
+    "window-close": {
+      "success": 0.24,
+      "n": 50
+    }
+  },
+  "old_success_mean": 0.33799999999999997
+}

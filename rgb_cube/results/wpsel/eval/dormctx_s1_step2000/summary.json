@@ -1,0 +1,9 @@
+{
+  "task": "waypoint",
+  "successes": 162,
+  "trials": 256,
+  "success_rate": 0.6328125,
+  "full_frozen_split": true,
+  "policy": null,
+  "checkpoint": "/home/salman/dgn_rgb/runs/baselines/wpsel/dormctx_s1/step_002000.pt"
+}

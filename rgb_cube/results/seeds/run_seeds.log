@@ -1,0 +1,68 @@
+DONE
+[start] Sat Dec 19 06:54:00 PM UTC 2026
+[de] waypoint full expanded-base "successes": 224 Sat Dec 19 06:57:25 PM UTC 2026
+[de] waypoint full expanded-skill "successes": 162 Sat Dec 19 07:06:39 PM UTC 2026
+[de] waypoint source-data-free expanded-base "successes": 98 Sat Dec 19 07:12:41 PM UTC 2026
+[de] waypoint source-data-free expanded-skill "successes": 137 Sat Dec 19 07:23:23 PM UTC 2026
+[de] keepout full expanded-base "successes": 225 Sat Dec 19 07:27:04 PM UTC 2026
+[train] ours_waypoint_s1 done Sat Dec 19 07:31:58 PM UTC 2026
+[train] finetune_waypoint_s1 done Sat Dec 19 07:32:05 PM UTC 2026
+[train] tail_waypoint_s1 done Sat Dec 19 07:33:13 PM UTC 2026
+[de] keepout full expanded-skill "successes": 225 Sat Dec 19 07:37:38 PM UTC 2026
+[train] replay_waypoint_s1 done Sat Dec 19 07:43:02 PM UTC 2026
+[de] keepout source-data-free expanded-base "successes": 86 Sat Dec 19 07:43:55 PM UTC 2026
+[de] keepout source-data-free expanded-skill "successes": 193 Sat Dec 19 07:54:39 PM UTC 2026
+[de] all done Sat Dec 19 07:54:39 PM UTC 2026
+[train] tail_keepout_s1 done Sat Dec 19 08:02:12 PM UTC 2026
+[train] finetune_keepout_s1 done Sat Dec 19 08:03:12 PM UTC 2026
+[train] ours_keepout_s1 done Sat Dec 19 08:03:22 PM UTC 2026
+[train] replay_keepout_s1 done Sat Dec 19 08:18:50 PM UTC 2026
+[train] ours_waypoint_s2 done Sat Dec 19 08:37:58 PM UTC 2026
+[train] finetune_waypoint_s2 done Sat Dec 19 08:38:09 PM UTC 2026
+[train] finetune_keepout_s2 done Sat Dec 19 08:38:17 PM UTC 2026
+[train] ours_keepout_s2 done Sat Dec 19 08:38:22 PM UTC 2026
+[train] replay_waypoint_s2 done Sat Dec 19 08:44:06 PM UTC 2026
+[train] tail_keepout_s2 done Sat Dec 19 08:45:08 PM UTC 2026
+[train] tail_waypoint_s2 done Sat Dec 19 08:50:07 PM UTC 2026
+[train] replay_keepout_s2 done Sat Dec 19 08:50:22 PM UTC 2026
+[train] all done Sat Dec 19 08:50:22 PM UTC 2026
+[eval] ours_waypoint_s2 "successes": 179 Sat Dec 19 08:57:56 PM UTC 2026
+[eval] ours_waypoint_s1 "successes": 164 Sat Dec 19 08:57:59 PM UTC 2026
+[eval] tail_waypoint_s2 "successes": 172 Sat Dec 19 09:05:24 PM UTC 2026
+[eval] tail_waypoint_s1 "successes": 171 Sat Dec 19 09:05:30 PM UTC 2026
+[eval] finetune_waypoint_s2 "successes": 182 Sat Dec 19 09:13:10 PM UTC 2026
+[eval] finetune_waypoint_s1 "successes": 106 Sat Dec 19 09:13:37 PM UTC 2026
+[eval] replay_waypoint_s2 "successes": 166 Sat Dec 19 09:21:01 PM UTC 2026
+[eval] replay_waypoint_s1 "successes": 110 Sat Dec 19 09:21:23 PM UTC 2026
+[eval] finetune_waypoint_s2_base "successes": 153 Sat Dec 19 09:24:58 PM UTC 2026
+[eval] finetune_waypoint_s1_base "successes": 130 Sat Dec 19 09:25:45 PM UTC 2026
+[eval] replay_waypoint_s2_base "successes": 211 Sat Dec 19 09:28:05 PM UTC 2026
+[eval] replay_waypoint_s1_base "successes": 218 Sat Dec 19 09:28:53 PM UTC 2026
+[eval] ours_keepout_s2 "successes": 120 Sat Dec 19 09:36:39 PM UTC 2026
+[eval] ours_keepout_s1 "successes": 141 Sat Dec 19 09:37:26 PM UTC 2026
+[eval] tail_keepout_s2 "successes": 137 Sat Dec 19 09:45:13 PM UTC 2026
+[eval] tail_keepout_s1 "successes": 143 Sat Dec 19 09:46:09 PM UTC 2026
+[eval] finetune_keepout_s1 "successes": 161 Sat Dec 19 09:56:02 PM UTC 2026
+[eval] finetune_keepout_s2 "successes": 189 Sat Dec 19 09:56:07 PM UTC 2026
+[eval] replay_keepout_s1 "successes": 125 Sat Dec 19 10:09:07 PM UTC 2026
+[eval] replay_keepout_s2 "successes": 149 Sat Dec 19 10:09:22 PM UTC 2026
+[eval] finetune_keepout_s1_base "successes": 11 Sat Dec 19 10:17:45 PM UTC 2026
+[eval] finetune_keepout_s2_base "successes": 18 Sat Dec 19 10:17:53 PM UTC 2026
+[eval] replay_keepout_s1_base "successes": 178 Sat Dec 19 10:22:40 PM UTC 2026
+[eval] replay_keepout_s2_base "successes": 193 Sat Dec 19 10:22:42 PM UTC 2026
+method    task      test         seed0 seed1 seed2   mean/256 (sd)
+ours      waypoint  skill          200   164   179    181.0 (18.1)
+tail      waypoint  skill          195   171   172    179.3 (13.6)
+finetune  waypoint  skill          150   106   182    146.0 (38.2)
+finetune  waypoint  base after     160   130   153    147.7 (15.7)
+replay    waypoint  skill          175   110   166    150.3 (35.2)
+replay    waypoint  base after     219   218   211    216.0 (4.4)
+ours      keepout   skill          174   141   120    145.0 (27.2)
+tail      keepout   skill          183   143   137    154.3 (25.0)
+finetune  keepout   skill          171   161   189    173.7 (14.2)
+finetune  keepout   base after      16    11    18     15.0 (3.6)
+replay    keepout   skill          193   125   149    155.7 (34.5)
+replay    keepout   base after     231   178   193    200.7 (27.3)
+ALL DONE Sat Dec 19 10:22:42 PM UTC 2026
+
+[exited with code 0]

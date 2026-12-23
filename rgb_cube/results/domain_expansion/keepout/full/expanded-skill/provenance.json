@@ -1,0 +1,28 @@
+{
+  "role": "expanded-skill",
+  "task": "keepout",
+  "base_sha256": "43f1911510a2e4e34a508723f511b0979b9210f51212709b1aa457147594614c",
+  "checkpoint_sha256": "eddd214f7425b016b59021b2df8af3e6e371384bc5d5f8e672c66333c62f7fa4",
+  "protocol_sha256": "3a13d588ca06a2d1e36598b70fd460e79718bfa9fb495043e61980dbc66fa6c4",
+  "command": [
+    "/home/salman/dgn_rgb/.venv/bin/python",
+    "-m",
+    "rgb_cube.benchmark",
+    "evaluate",
+    "--task",
+    "keepout",
+    "--base",
+    "models/base.pt",
+    "--out",
+    "runs/baselines/domain_expansion/keepout/full/expanded-skill",
+    "--workers",
+    "8",
+    "--device",
+    "cuda",
+    "--checkpoint",
+    "models/domain_expansion/cube-keepout-full.pt",
+    "--policy",
+    "baselines.domain_expansion.policy:build"
+  ],
+  "seconds": 633.1904141791165
+}

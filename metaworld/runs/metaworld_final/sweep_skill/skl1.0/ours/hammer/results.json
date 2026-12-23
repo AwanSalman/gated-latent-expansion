@@ -1,0 +1,22 @@
+{
+ "path": "runs/sweep_skill/skl1.0/ours/hammer/model.pt",
+ "type": "skill",
+ "new_task": {
+  "hammer": {
+   "success": 0.52,
+   "n": 50,
+   "mode_counts": {
+    "-1": 1,
+    "0": 10,
+    "1": 15
+   },
+   "demo_modes": [
+    0,
+    1
+   ],
+   "coverage": 1.0,
+   "consistency": 0.7228571428571429,
+   "n_latents": 10
+  }
+ }
+}

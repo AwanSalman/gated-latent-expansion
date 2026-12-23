@@ -1,0 +1,11 @@
+DoRM alpha selection on development resets (/128, disjoint from test panels).
+Waypoint: final step. Keepout: best of steps 1500/3000/4500 (select_ckpt).
+
+dorm_a1      waypoint dev=0  keepout dev (best step)=56
+dorm_a01     waypoint dev=0  keepout dev (best step)=56
+  -> selected alpha for dorm: waypoint a1, keepout a1  (a1 = 1.0, a01 = 0.1)
+
+dormctx_a1   waypoint dev=100  keepout dev (best step)=73
+dormctx_a01  waypoint dev=44  keepout dev (best step)=68
+  -> selected alpha for dormctx: waypoint a1, keepout a1  (a1 = 1.0, a01 = 0.1)
+

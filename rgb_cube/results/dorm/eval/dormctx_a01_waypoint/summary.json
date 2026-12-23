@@ -1,0 +1,9 @@
+{
+  "task": "waypoint",
+  "successes": 73,
+  "trials": 256,
+  "success_rate": 0.28515625,
+  "full_frozen_split": true,
+  "policy": null,
+  "checkpoint": "runs/baselines/dorm/dormctx_a01_waypoint/inference.pt"
+}

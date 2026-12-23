@@ -1,0 +1,63 @@
+{
+  "path": "runs/metaworld_r1_skl01/seed2/sweep/ours/faucet-close_n25/model.pt",
+  "type": "skill",
+  "old_tasks": {
+    "reach": {
+      "success": 1.0,
+      "n": 50
+    },
+    "push": {
+      "success": 0.92,
+      "n": 50
+    },
+    "pick-place": {
+      "success": 0.94,
+      "n": 50
+    },
+    "door-open": {
+      "success": 0.92,
+      "n": 50
+    },
+    "drawer-open": {
+      "success": 0.96,
+      "n": 50
+    },
+    "drawer-close": {
+      "success": 1.0,
+      "n": 50
+    },
+    "button-press-topdown": {
+      "success": 1.0,
+      "n": 50
+    },
+    "peg-insert-side": {
+      "success": 0.76,
+      "n": 50
+    },
+    "window-open": {
+      "success": 1.0,
+      "n": 50
+    },
+    "window-close": {
+      "success": 1.0,
+      "n": 50
+    }
+  },
+  "old_success_mean": 0.95,
+  "new_task": {
+    "faucet-close": {
+      "success": 0.9,
+      "n": 50,
+      "mode_counts": {
+        "0": 45
+      },
+      "demo_modes": [
+        0,
+        1
+      ],
+      "coverage": 0.5,
+      "consistency": 1.0,
+      "n_latents": 10
+    }
+  }
+}

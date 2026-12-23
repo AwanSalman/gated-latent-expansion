@@ -1,0 +1,9 @@
+{
+  "task": "base",
+  "successes": 211,
+  "trials": 256,
+  "success_rate": 0.82421875,
+  "full_frozen_split": true,
+  "policy": "rgb_baselines.policy:build",
+  "checkpoint": "runs/baselines/seeds/specs/replay_waypoint_s2_base.json"
+}

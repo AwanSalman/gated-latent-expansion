@@ -1,0 +1,9 @@
+{
+  "task": "keepout",
+  "successes": 149,
+  "trials": 256,
+  "success_rate": 0.58203125,
+  "full_frozen_split": true,
+  "policy": null,
+  "checkpoint": "runs/baselines/seeds/replay_keepout_s2/inference.pt"
+}

@@ -1,0 +1,14 @@
+{
+  "task": "keepout",
+  "successes": 72,
+  "trials": 128,
+  "latent_seed": 72101,
+  "reset_seeds": [
+    64102101,
+    64102228
+  ],
+  "development_only": true,
+  "seconds": 245.8952712416649,
+  "checkpoint": "runs/baselines/seeds/ours_keepout_s2/step_001500.pt",
+  "policy": null
+}

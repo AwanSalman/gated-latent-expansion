@@ -1,0 +1,9 @@
+{
+  "task": "keepout",
+  "successes": 170,
+  "trials": 256,
+  "success_rate": 0.6640625,
+  "full_frozen_split": true,
+  "policy": null,
+  "checkpoint": "runs/baselines/seeds/tail_keepout_s2/step_003000.pt"
+}

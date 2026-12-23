@@ -1,0 +1,9 @@
+{
+  "task": "waypoint",
+  "successes": 150,
+  "trials": 256,
+  "success_rate": 0.5859375,
+  "full_frozen_split": true,
+  "policy": null,
+  "checkpoint": "runs/baselines/ft_waypoint/inference.pt"
+}

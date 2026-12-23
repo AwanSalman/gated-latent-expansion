@@ -1,0 +1,65 @@
+{
+  "path": "runs/metaworld_r1_skl01/seed1/finetune/hammer/model.pt",
+  "type": "joint",
+  "old_tasks": {
+    "reach": {
+      "success": 0.0,
+      "n": 50
+    },
+    "push": {
+      "success": 0.02,
+      "n": 50
+    },
+    "pick-place": {
+      "success": 0.0,
+      "n": 50
+    },
+    "door-open": {
+      "success": 0.0,
+      "n": 50
+    },
+    "drawer-open": {
+      "success": 0.2,
+      "n": 50
+    },
+    "drawer-close": {
+      "success": 0.44,
+      "n": 50
+    },
+    "button-press-topdown": {
+      "success": 0.04,
+      "n": 50
+    },
+    "peg-insert-side": {
+      "success": 0.0,
+      "n": 50
+    },
+    "window-open": {
+      "success": 0.04,
+      "n": 50
+    },
+    "window-close": {
+      "success": 0.04,
+      "n": 50
+    }
+  },
+  "old_success_mean": 0.07800000000000001,
+  "new_task": {
+    "hammer": {
+      "success": 0.42,
+      "n": 50,
+      "mode_counts": {
+        "-1": 1,
+        "0": 12,
+        "1": 8
+      },
+      "demo_modes": [
+        0,
+        1
+      ],
+      "coverage": 1.0,
+      "consistency": 0.7449735449735448,
+      "n_latents": 9
+    }
+  }
+}

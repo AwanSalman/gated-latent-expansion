@@ -1,0 +1,137 @@
+{
+  "path": "runs/metaworld_r1/seed2/ours/keepout/model.pt",
+  "type": "skill",
+  "old_tasks": {
+    "reach": {
+      "success": 1.0,
+      "n": 50
+    },
+    "push": {
+      "success": 0.92,
+      "n": 50
+    },
+    "pick-place": {
+      "success": 0.94,
+      "n": 50
+    },
+    "door-open": {
+      "success": 0.92,
+      "n": 50
+    },
+    "drawer-open": {
+      "success": 0.96,
+      "n": 50
+    },
+    "drawer-close": {
+      "success": 1.0,
+      "n": 50
+    },
+    "button-press-topdown": {
+      "success": 1.0,
+      "n": 50
+    },
+    "peg-insert-side": {
+      "success": 0.76,
+      "n": 50
+    },
+    "window-open": {
+      "success": 1.0,
+      "n": 50
+    },
+    "window-close": {
+      "success": 1.0,
+      "n": 50
+    }
+  },
+  "old_success_mean": 0.95,
+  "modifier": {
+    "reach": {
+      "n": 50,
+      "success": 0.98,
+      "success_no_entry": 0.92,
+      "entry_rate": 0.06,
+      "base_success": 0.98,
+      "base_entry_rate": 0.06,
+      "clearance": 0.022030431213587658,
+      "base_clearance": 0.02205437999303238,
+      "deviation": 0.0001940759249250478,
+      "mode_counts": {
+        "0": 21,
+        "1": 25
+      },
+      "demo_modes": [
+        0,
+        1
+      ],
+      "coverage": 1.0,
+      "consistency": 0.5855555555555555,
+      "n_latents": 10
+    },
+    "door-open": {
+      "n": 50,
+      "success": 0.98,
+      "success_no_entry": 0.8,
+      "entry_rate": 0.18,
+      "base_success": 0.96,
+      "base_entry_rate": 0.2,
+      "clearance": 0.019603282434390034,
+      "base_clearance": 0.01874493298416714,
+      "deviation": 0.02872268986715884,
+      "mode_counts": {
+        "0": 29,
+        "1": 11
+      },
+      "demo_modes": [
+        0,
+        1
+      ],
+      "coverage": 1.0,
+      "consistency": 0.6233333333333333,
+      "n_latents": 10
+    },
+    "button-press-topdown": {
+      "n": 50,
+      "success": 1.0,
+      "success_no_entry": 0.92,
+      "entry_rate": 0.08,
+      "base_success": 1.0,
+      "base_entry_rate": 0.08,
+      "clearance": 0.03312867144017386,
+      "base_clearance": 0.03317827400919137,
+      "deviation": 0.00024503466152796775,
+      "mode_counts": {
+        "0": 22,
+        "1": 24
+      },
+      "demo_modes": [
+        0,
+        1
+      ],
+      "coverage": 1.0,
+      "consistency": 0.63,
+      "n_latents": 10
+    },
+    "drawer-close": {
+      "n": 50,
+      "success": 1.0,
+      "success_no_entry": 0.68,
+      "entry_rate": 0.32,
+      "base_success": 1.0,
+      "base_entry_rate": 0.32,
+      "clearance": 0.015012870129220474,
+      "base_clearance": 0.014825345863368575,
+      "deviation": 0.0004043458793030448,
+      "mode_counts": {
+        "0": 24,
+        "1": 10
+      },
+      "demo_modes": [
+        0,
+        1
+      ],
+      "coverage": 1.0,
+      "consistency": 0.7,
+      "n_latents": 10
+    }
+  }
+}

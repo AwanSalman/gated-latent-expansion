@@ -1,0 +1,9 @@
+{
+  "task": "base",
+  "successes": 16,
+  "trials": 256,
+  "success_rate": 0.0625,
+  "full_frozen_split": true,
+  "policy": "rgb_baselines.policy:build",
+  "checkpoint": "runs/baselines/specs/ft_keepout_base.json"
+}

@@ -1,0 +1,14 @@
+{
+  "task": "keepout",
+  "successes": 25,
+  "trials": 128,
+  "latent_seed": 72101,
+  "reset_seeds": [
+    64102101,
+    64102228
+  ],
+  "development_only": true,
+  "seconds": 182.49413777329028,
+  "checkpoint": "runs/baselines/divabl/div3_nofb/step_004500.pt",
+  "policy": null
+}

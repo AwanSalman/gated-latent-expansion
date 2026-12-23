@@ -1,0 +1,21 @@
+{
+ "path": "runs/sweep_skill/skl0.3/ours/push-back/model.pt",
+ "type": "skill",
+ "new_task": {
+  "push-back": {
+   "success": 0.74,
+   "n": 50,
+   "mode_counts": {
+    "0": 12,
+    "1": 25
+   },
+   "demo_modes": [
+    0,
+    1
+   ],
+   "coverage": 1.0,
+   "consistency": 0.6490079365079365,
+   "n_latents": 10
+  }
+ }
+}

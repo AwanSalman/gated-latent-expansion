@@ -1,0 +1,94 @@
+{
+ "path": "runs/sweep_skill/keep0.3_skl0.3/ours/keepout/model.pt",
+ "type": "skill",
+ "modifier": {
+  "reach": {
+   "n": 50,
+   "success": 0.98,
+   "success_no_entry": 0.92,
+   "entry_rate": 0.06,
+   "base_success": 0.96,
+   "base_entry_rate": 0.02,
+   "clearance": 0.022894548664226567,
+   "base_clearance": 0.022984478307986403,
+   "deviation": 0.013877761419045802,
+   "mode_counts": {
+    "0": 26,
+    "1": 20
+   },
+   "demo_modes": [
+    0,
+    1
+   ],
+   "coverage": 1.0,
+   "consistency": 0.6747222222222222,
+   "n_latents": 10
+  },
+  "door-open": {
+   "n": 50,
+   "success": 0.9,
+   "success_no_entry": 0.76,
+   "entry_rate": 0.18,
+   "base_success": 0.8,
+   "base_entry_rate": 0.18,
+   "clearance": 0.018937583144163817,
+   "base_clearance": 0.01974113366494343,
+   "deviation": 0.03733092925496149,
+   "mode_counts": {
+    "0": 34,
+    "1": 4
+   },
+   "demo_modes": [
+    0,
+    1
+   ],
+   "coverage": 1.0,
+   "consistency": 0.8957142857142857,
+   "n_latents": 10
+  },
+  "button-press-topdown": {
+   "n": 50,
+   "success": 1.0,
+   "success_no_entry": 0.84,
+   "entry_rate": 0.16,
+   "base_success": 1.0,
+   "base_entry_rate": 0.12,
+   "clearance": 0.02725625238000265,
+   "base_clearance": 0.0346607169515617,
+   "deviation": 0.02076139793008939,
+   "mode_counts": {
+    "0": 9,
+    "1": 33
+   },
+   "demo_modes": [
+    0,
+    1
+   ],
+   "coverage": 1.0,
+   "consistency": 0.7200000000000001,
+   "n_latents": 10
+  },
+  "drawer-close": {
+   "n": 50,
+   "success": 1.0,
+   "success_no_entry": 0.8,
+   "entry_rate": 0.2,
+   "base_success": 1.0,
+   "base_entry_rate": 0.34,
+   "clearance": 0.019675433439672565,
+   "base_clearance": 0.015442649929455843,
+   "deviation": 0.012840570046742432,
+   "mode_counts": {
+    "0": 30,
+    "1": 10
+   },
+   "demo_modes": [
+    0,
+    1
+   ],
+   "coverage": 1.0,
+   "consistency": 0.74,
+   "n_latents": 10
+  }
+ }
+}

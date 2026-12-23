@@ -1,0 +1,9 @@
+{
+  "task": "base",
+  "successes": 160,
+  "trials": 256,
+  "success_rate": 0.625,
+  "full_frozen_split": true,
+  "policy": "rgb_baselines.policy:build",
+  "checkpoint": "runs/baselines/specs/ft_waypoint_base.json"
+}

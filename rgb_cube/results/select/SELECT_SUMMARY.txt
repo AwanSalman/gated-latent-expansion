@@ -1,0 +1,37 @@
+Keepout checkpoint selection on 128 development resets (disjoint from the test panels).
+test = /256 on the held-out panel; final = step 4500; sel = selected step.
+
+ours_s0        dev(1500/3000/4500)=[65, 80, 83]  selected=4500  test final=174 sel=174
+ours_s1        dev(1500/3000/4500)=[82, 82, 71]  selected=3000  test final=141 sel=168
+ours_s2        dev(1500/3000/4500)=[72, 93, 60]  selected=3000  test final=120 sel=185
+tail_s0        dev(1500/3000/4500)=[71, 78, 91]  selected=4500  test final=183 sel=183
+tail_s1        dev(1500/3000/4500)=[91, 76, 76]  selected=1500  test final=143 sel=172
+tail_s2        dev(1500/3000/4500)=[80, 88, 70]  selected=3000  test final=137 sel=170
+finetune_s0    dev(1500/3000/4500)=[67, 70, 86]  selected=4500  test final=171 sel=171  base after final=16 sel=16
+finetune_s1    dev(1500/3000/4500)=[72, 86, 84]  selected=3000  test final=161 sel=168  base after final=11 sel=26
+finetune_s2    dev(1500/3000/4500)=[77, 88, 82]  selected=3000  test final=189 sel=185  base after final=18 sel=32
+replay_s0      dev(1500/3000/4500)=[72, 71, 106]  selected=4500  test final=193 sel=193  base after final=231 sel=231
+replay_s1      dev(1500/3000/4500)=[73, 80, 69]  selected=3000  test final=125 sel=156  base after final=178 sel=184
+replay_s2      dev(1500/3000/4500)=[92, 82, 74]  selected=1500  test final=149 sel=173  base after final=193 sel=217
+dorm_a1        dev(1500/3000/4500)=[56, 54, 54]  selected=1500  test final=107 sel=101
+dorm_a01       dev(1500/3000/4500)=[52, 56, 56]  selected=4500  test final=106 sel=106
+dormctx_a1     dev(1500/3000/4500)=[62, 67, 73]  selected=4500  test final=140 sel=140
+dormctx_a01    dev(1500/3000/4500)=[62, 54, 68]  selected=4500  test final=138 sel=138
+r32_s0         dev(1500/3000/4500)=[49, 60, 83]  selected=4500  test final=165 sel=165
+r32_s1         dev(1500/3000/4500)=[77, 88, 67]  selected=3000  test final=141 sel=168
+r32_s2         dev(1500/3000/4500)=[78, 94, 57]  selected=3000  test final=125 sel=190
+r64_s0         dev(1500/3000/4500)=[65, 80, 83]  selected=4500  test final=174 sel=174
+r64_s1         dev(1500/3000/4500)=[82, 82, 71]  selected=3000  test final=141 sel=168
+r64_s2         dev(1500/3000/4500)=[72, 93, 60]  selected=3000  test final=120 sel=185
+
+method        n  final mean (sd)  selected mean (sd)  base after final/sel
+ours          3     145.0 (27.2)         175.7 (8.6)                      
+tail          3     154.3 (25.0)         175.0 (7.0)                      
+finetune      3     173.7 (14.2)         174.7 (9.1) 15.0 (3.6) / 24.7 (8.1)
+replay        3     155.7 (34.5)        174.0 (18.5) 200.7 (27.3) / 210.7 (24.1)
+dorm_a1       1            107.0               101.0                      
+dorm_a01      1            106.0               106.0                      
+dormctx_a1    1            140.0               140.0                      
+dormctx_a01   1            138.0               138.0                      
+ours_r32      3     143.7 (20.1)        174.3 (13.7)                      
+ours_r64      3     145.0 (27.2)         175.7 (8.6)                      

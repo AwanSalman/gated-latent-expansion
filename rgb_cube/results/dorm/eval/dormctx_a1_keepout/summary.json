@@ -1,0 +1,9 @@
+{
+  "task": "keepout",
+  "successes": 140,
+  "trials": 256,
+  "success_rate": 0.546875,
+  "full_frozen_split": true,
+  "policy": null,
+  "checkpoint": "runs/baselines/dorm/dormctx_a1_keepout/inference.pt"
+}

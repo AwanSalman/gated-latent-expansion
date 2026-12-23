@@ -1,0 +1,14 @@
+{
+  "task": "waypoint",
+  "successes": 39,
+  "trials": 128,
+  "latent_seed": 71101,
+  "reset_seeds": [
+    64101101,
+    64101228
+  ],
+  "development_only": true,
+  "seconds": 58.44740165800613,
+  "checkpoint": "runs/baselines/wpsel/dormctx_s0/step_001000.pt",
+  "policy": null
+}

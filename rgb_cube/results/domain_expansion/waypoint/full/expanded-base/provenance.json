@@ -1,0 +1,28 @@
+{
+  "role": "expanded-base",
+  "task": "base",
+  "base_sha256": "43f1911510a2e4e34a508723f511b0979b9210f51212709b1aa457147594614c",
+  "checkpoint_sha256": "8e4190c7147981349530087a6843c3d895523628e603d0ffe79562b1fdcb1340",
+  "protocol_sha256": "3a13d588ca06a2d1e36598b70fd460e79718bfa9fb495043e61980dbc66fa6c4",
+  "command": [
+    "/home/salman/dgn_rgb/.venv/bin/python",
+    "-m",
+    "rgb_cube.benchmark",
+    "evaluate",
+    "--task",
+    "base",
+    "--base",
+    "models/base.pt",
+    "--out",
+    "runs/baselines/domain_expansion/waypoint/full/expanded-base",
+    "--workers",
+    "8",
+    "--device",
+    "cuda",
+    "--checkpoint",
+    "models/domain_expansion/cube-waypoint-full.pt",
+    "--policy",
+    "baselines.domain_expansion.policy:build"
+  ],
+  "seconds": 203.46621335297823
+}

@@ -1,0 +1,6 @@
+# Python 3.10–3.13 required (metaworld 3.1.1 supports only these)
+torch>=2.1
+numpy
+pyyaml
+metaworld==3.1.1   # Meta-World only (pulls in mujoco + gymnasium)
+pytest             # optional, for tests/

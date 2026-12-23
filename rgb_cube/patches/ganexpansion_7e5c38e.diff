@@ -1,0 +1,137 @@
+diff --git a/visual_cube16/replay_capacity_base.py b/visual_cube16/replay_capacity_base.py
+index 0a60ea6..dadd2ba 100644
+--- a/visual_cube16/replay_capacity_base.py
++++ b/visual_cube16/replay_capacity_base.py
+@@ -31,7 +31,10 @@ def render(job, task="base"):
+             replay_from_traces.main()
+     report = json.loads(proof.read_text())
+     original = json.loads((source / "metadata" / relative.with_suffix(".json")).read_text())
+-    assert "nvidia" in report["GL"]["vendor"].lower() and report["no_latent_labels_in_policy_HDF"]
++    # Provenance check: the archived corpus was rendered with NVIDIA EGL. ALLOW_SOFTWARE_GL=1 accepts
++    # another renderer (Mesa on our server); every other check below still applies.
++    assert ("nvidia" in report["GL"]["vendor"].lower() or os.environ.get("ALLOW_SOFTWARE_GL") == "1") \
++        and report["no_latent_labels_in_policy_HDF"]
+     assert len(report["records"]) == len(original["episodes"])
+     assert all(row["actions_bitwise_equal"] for row in report["records"])
+     return {"file": filename, "sha256": sha256(path), "episodes": len(report["records"]),
+diff --git a/visual_cube16/train_posterior_sample.py b/visual_cube16/train_posterior_sample.py
+index 57b4a61..1ac5d18 100644
+--- a/visual_cube16/train_posterior_sample.py
++++ b/visual_cube16/train_posterior_sample.py
+@@ -23,6 +23,8 @@ from torch.nn import functional as F
+ from visual_latent16.models import (BasePolicy, SkillPolicy, load_base,
+     published_adapter_config, checkpoint_info, BASE_FORMAT, SKILL_FORMAT)
+ from visual_latent16.core import kl_loss
++
++DIVERSITY = dict(weight=0., tau=1., batch=8)  # set by rgb_baselines.train; 0 = off
+ from cube_addons.losses import reconstruction
+ from visual_cube.recipes import recipe_for
+ from visual_cube.objectives import preserve, prefix_mse
+@@ -1193,6 +1195,25 @@ def main():
+                         reference = model.actor.base(visual, expand(base_code))
+                     preservation = preserve(rec, generated_prior, reference, mask)
+             loss = cfg.rec * rec_loss + cfg.latent * cycle + cfg.kl * kl + adv_scale * adversarial + cfg.keep * preservation
++            if DIVERSITY['weight'] and task != 'base':
++                count = min(DIVERSITY['batch'], len(actions))
++                z1, z2 = torch.randn_like(mu[:count]), torch.randn_like(mu[:count])
++                g1, g2 = generate(z1, count)[0], generate(z2, count)[0]
++                gap = (g1 - g2).abs().mean(-1)
++                m = mask[:count].to(gap.dtype)
++                if m.dim() > gap.dim():
++                    m = m.mean(-1)
++                while m.dim() < gap.dim():
++                    m = m[..., None]
++                m = m.expand_as(gap)
++                gap = (gap * m).flatten(1).sum(1) / m.flatten(1).sum(1).clamp_min(1.)
++                ratio = gap / (z1 - z2).abs().mean(-1).clamp_min(1e-6)
++                diversity_term = ratio.clamp(max=DIVERSITY['tau']).mean()
++                loss = loss - DIVERSITY['weight'] * diversity_term
++                if step % 25 == 0:
++                    with (run / 'diversity.jsonl').open('a') as handle:
++                        handle.write(json.dumps(dict(step=step, ratio=float(ratio.detach().mean()),
++                                                     term=float(diversity_term.detach()))) + '\n')
+             if route_pairs is not None and step % 4 == 0:
+                 paired_loss = route_pair_loss(model, route_pairs, args.seed, step, device, base.config.z_dim)
+                 loss = loss + args.route_pair_weight * paired_loss
+diff --git a/visual_latent16/adapters.py b/visual_latent16/adapters.py
+index 93c9981..ea7eac6 100644
+--- a/visual_latent16/adapters.py
++++ b/visual_latent16/adapters.py
+@@ -40,6 +40,9 @@ class AdapterConfig:
+     transport_gate: bool = False
+     ignore_time: bool = False
+     replace_base_latent: bool = False
++    dorm: bool = False
++    dorm_alpha: float = 1.0
++    dorm_context: bool = False
+ 
+ 
+ class LowRank(nn.Module):
+@@ -125,6 +128,10 @@ class GatedGenerator(nn.Module):
+         generator_z = nz if c.replace_base_latent else bz
+         if c.no_new_latent:
+             nz = torch.zeros_like(nz)
++            if c.replace_base_latent:
++                generator_z = torch.zeros_like(generator_z)
++        if c.dorm:
++            return self._dorm_forward(state, base_z, x, generator_z, context, gate, return_logits, backbone, leading)
+         if c.sign_feature:
+             nz = torch.cat([nz, torch.sign(nz[:, :1])], -1)
+         wn = self.mapping(nz)
+@@ -171,6 +178,28 @@ class GatedGenerator(nn.Module):
+             if return_logits:logits=torch.where(local.reshape(*leading)[...,None,None],logits,self.base_logits(state,base_z))
+         return (actions,logits) if return_logits else actions
+ 
++    def _dorm_forward(self, state, base_z, x, z, context, gate, return_logits, backbone, leading):
++        """DoRM: frozen synthesis; style = alpha*A_t(f_t(z)) + (1-alpha)*A_s(f_s(z))."""
++        c, b = self.config, self.base_config
++        w_s = backbone.mapping(z)
++        pre = self.dorm_mapping[0](z)
++        if self.dorm_context is not None:
++            pre = pre + self.dorm_context(context.reshape(-1, c.context_dim))
++        w_t = self.dorm_mapping[1:](pre)
++        h = F.leaky_relu(backbone.state_input(x), .2)
++        for i, block in enumerate(backbone.blocks):
++            style = (1-c.dorm_alpha)*block.style(w_s) + c.dorm_alpha*self.dorm_affine[i](w_t)
++            scale, shift = style.chunk(2, -1)
++            h = (h+F.leaky_relu(block.norm(block.linear(h))*(1+scale)+shift, .2))*2**-.5
++        out = backbone.to_actions(h)
++        actions = out.tanh().reshape(*leading, b.horizon, b.action_dim)
++        logits = out.reshape(*leading, b.horizon, b.action_dim) if return_logits else None
++        if torch.is_tensor(gate):
++            actions = torch.where(gate.bool()[..., None, None], actions, self.base(state, base_z))
++            if return_logits:
++                logits = torch.where(gate.bool()[..., None, None], logits, self.base_logits(state, base_z))
++        return (actions, logits) if return_logits else actions
++
+     def trainable(self):
+         return [p for p in self.parameters() if p.requires_grad]
+ 
+diff --git a/visual_latent16/models.py b/visual_latent16/models.py
+index c3b72aa..13e1988 100644
+--- a/visual_latent16/models.py
++++ b/visual_latent16/models.py
+@@ -242,9 +242,21 @@ class ActionAdapter(GatedGenerator):
+         if isinstance(c,dict):self.config=c=AdapterConfig(**c)
+         assert c.context_dim==DIM and not c.transport_gate and not c.ignore_time,'Visual context has no numeric transport/time slots'
+         if c.replace_base_latent:
+-            if c.new_z_dim != b.z_dim or c.sign_feature or c.no_new_latent or b.route_feature:
++            if c.new_z_dim != b.z_dim or c.sign_feature or b.route_feature:
+                 raise ValueError("Latent replacement requires a full, unlabelled skill code matching the frozen base")
+-        self.active_backbone=None
++        # Baselines (off by default): finetune_base trains a copy of the shared generator;
++        # no_new_latent zeroes the skill code (TAIL-like, deterministic adapter).
++        self.active_backbone=deepcopy(self.base).requires_grad_(True) if c.finetune_base else None
++        if c.dorm:
++            # DoRM baseline: new M&A module = trainable copies of the frozen mapping and affine layers.
++            self.mapping=self.context=self.input_lora=self.layer_lora=self.output_lora=None
++            self.modulations=self.output_modulation=None
++            self.dorm_mapping=deepcopy(self.base.mapping).requires_grad_(True)
++            self.dorm_affine=nn.ModuleList([deepcopy(block.style).requires_grad_(True) for block in self.base.blocks])
++            self.dorm_context=nn.Linear(c.context_dim,self.base.mapping[0].out_features,bias=False) if c.dorm_context else None
++            if self.dorm_context is not None:nn.init.zeros_(self.dorm_context.weight)
++            self.execute_steps=8
++            return
+         self.mapping=nn.Sequential(nn.Linear(c.new_z_dim+int(c.sign_feature),c.style_dim),nn.LeakyReLU(.2),nn.Linear(c.style_dim,c.style_dim),nn.LeakyReLU(.2),nn.Linear(c.style_dim,c.style_dim))
+         self.context=nn.Sequential(nn.Linear(c.style_dim+b.obs_dim+c.context_dim+b.z_dim,c.context_hidden),nn.LeakyReLU(.2),nn.Linear(c.context_hidden,c.context_hidden),nn.LeakyReLU(.2))
+         self.input_lora=LowRank(b.obs_dim,b.hidden,c.rank)

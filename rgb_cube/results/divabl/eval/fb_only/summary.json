@@ -1,0 +1,9 @@
+{
+  "task": "keepout",
+  "successes": 147,
+  "trials": 256,
+  "success_rate": 0.57421875,
+  "full_frozen_split": true,
+  "policy": null,
+  "checkpoint": "runs/baselines/divabl/fb_only/inference.pt"
+}

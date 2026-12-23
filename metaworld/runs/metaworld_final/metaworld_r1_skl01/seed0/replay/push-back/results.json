@@ -1,0 +1,76 @@
+{
+  "path": "runs/metaworld_r1_skl01/seed0/replay/push-back/model.pt",
+  "type": "joint",
+  "old_tasks": {
+    "reach": {
+      "success": 0.98,
+      "n": 50
+    },
+    "push": {
+      "success": 0.98,
+      "n": 50
+    },
+    "pick-place": {
+      "success": 0.98,
+      "n": 50
+    },
+    "door-open": {
+      "success": 0.78,
+      "n": 50
+    },
+    "drawer-open": {
+      "success": 0.96,
+      "n": 50
+    },
+    "drawer-close": {
+      "success": 1.0,
+      "n": 50
+    },
+    "button-press-topdown": {
+      "success": 1.0,
+      "n": 50
+    },
+    "peg-insert-side": {
+      "success": 0.76,
+      "n": 50
+    },
+    "window-open": {
+      "success": 1.0,
+      "n": 50
+    },
+    "window-close": {
+      "success": 1.0,
+      "n": 50
+    },
+    "hammer": {
+      "success": 0.9,
+      "n": 50
+    },
+    "push-wall": {
+      "success": 0.98,
+      "n": 50
+    },
+    "faucet-close": {
+      "success": 0.94,
+      "n": 50
+    }
+  },
+  "old_success_mean": 0.943076923076923,
+  "new_task": {
+    "push-back": {
+      "success": 0.58,
+      "n": 50,
+      "mode_counts": {
+        "0": 10,
+        "1": 19
+      },
+      "demo_modes": [
+        0,
+        1
+      ],
+      "coverage": 1.0,
+      "consistency": 0.7791666666666666,
+      "n_latents": 10
+    }
+  }
+}

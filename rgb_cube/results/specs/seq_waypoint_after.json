@@ -1,0 +1,1 @@
+{"mode": "skill", "skill": "runs/baselines/ft_waypoint/inference.pt", "skill_base": "models/base.pt", "backbone_from": "runs/baselines/seq_keepout/inference.pt", "backbone_base": "runs/baselines/ft_waypoint/base_after.pt"}

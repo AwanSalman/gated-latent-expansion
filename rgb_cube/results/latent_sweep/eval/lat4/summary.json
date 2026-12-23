@@ -1,0 +1,9 @@
+{
+  "task": "keepout",
+  "successes": 148,
+  "trials": 256,
+  "success_rate": 0.578125,
+  "full_frozen_split": true,
+  "policy": null,
+  "checkpoint": "runs/baselines/latent_sweep/lat4/inference.pt"
+}

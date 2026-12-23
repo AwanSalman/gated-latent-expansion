@@ -1,0 +1,23 @@
+{
+  "path": "runs/metaworld_r1_skl01/seed1/sweep/scratch/faucet-close_n50/model.pt",
+  "type": "joint",
+  "old_tasks": {},
+  "old_success_mean": NaN,
+  "new_task": {
+    "faucet-close": {
+      "success": 0.94,
+      "n": 50,
+      "mode_counts": {
+        "0": 43,
+        "1": 4
+      },
+      "demo_modes": [
+        0,
+        1
+      ],
+      "coverage": 1.0,
+      "consistency": 0.91765873015873,
+      "n_latents": 10
+    }
+  }
+}

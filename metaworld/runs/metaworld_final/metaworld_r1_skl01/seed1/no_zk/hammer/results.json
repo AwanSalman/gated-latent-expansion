@@ -1,0 +1,65 @@
+{
+  "path": "runs/metaworld_r1_skl01/seed1/no_zk/hammer/model.pt",
+  "type": "skill",
+  "old_tasks": {
+    "reach": {
+      "success": 0.76,
+      "n": 50
+    },
+    "push": {
+      "success": 0.86,
+      "n": 50
+    },
+    "pick-place": {
+      "success": 0.86,
+      "n": 50
+    },
+    "door-open": {
+      "success": 0.88,
+      "n": 50
+    },
+    "drawer-open": {
+      "success": 0.96,
+      "n": 50
+    },
+    "drawer-close": {
+      "success": 0.98,
+      "n": 50
+    },
+    "button-press-topdown": {
+      "success": 1.0,
+      "n": 50
+    },
+    "peg-insert-side": {
+      "success": 0.68,
+      "n": 50
+    },
+    "window-open": {
+      "success": 1.0,
+      "n": 50
+    },
+    "window-close": {
+      "success": 1.0,
+      "n": 50
+    }
+  },
+  "old_success_mean": 0.898,
+  "new_task": {
+    "hammer": {
+      "success": 0.28,
+      "n": 50,
+      "mode_counts": {
+        "-1": 2,
+        "0": 8,
+        "1": 4
+      },
+      "demo_modes": [
+        0,
+        1
+      ],
+      "coverage": 1.0,
+      "consistency": null,
+      "note": "no latent"
+    }
+  }
+}

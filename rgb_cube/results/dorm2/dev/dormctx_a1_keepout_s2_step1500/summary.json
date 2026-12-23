@@ -1,0 +1,14 @@
+{
+  "task": "keepout",
+  "successes": 75,
+  "trials": 128,
+  "latent_seed": 72101,
+  "reset_seeds": [
+    64102101,
+    64102228
+  ],
+  "development_only": true,
+  "seconds": 175.2632322255522,
+  "checkpoint": "runs/baselines/dorm2/dormctx_a1_keepout_s2/step_001500.pt",
+  "policy": null
+}

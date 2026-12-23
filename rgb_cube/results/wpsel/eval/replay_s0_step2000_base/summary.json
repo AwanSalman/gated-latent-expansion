@@ -1,0 +1,9 @@
+{
+  "task": "base",
+  "successes": 226,
+  "trials": 256,
+  "success_rate": 0.8828125,
+  "full_frozen_split": true,
+  "policy": "rgb_baselines.policy:build",
+  "checkpoint": "/home/salman/dgn_rgb/runs/baselines/wpsel/specs/replay_s0_step2000_base.json"
+}

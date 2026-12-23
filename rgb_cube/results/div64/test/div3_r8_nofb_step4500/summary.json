@@ -1,0 +1,9 @@
+{
+  "task": "keepout",
+  "successes": 66,
+  "trials": 256,
+  "success_rate": 0.2578125,
+  "full_frozen_split": true,
+  "policy": null,
+  "checkpoint": "runs/baselines/divabl/div3_nofb/step_004500.pt"
+}

@@ -1,0 +1,97 @@
+# Defaults shared by all domains. Domain files (toy.yaml, metaworld.yaml) override these,
+# and any key can be overridden on the command line:  --set model.z_dim=16 train_base.steps=5000
+# Every choice the proposal leaves open is a key here; see DECISIONS.md.
+
+domain: toy
+data_dir: data/toy
+run_dir: runs/toy
+device: auto          # auto | cpu | cuda | cuda:1 | mps
+seed: 0
+
+chunk:
+  horizon: 16         # actions per chunk (proposal: 16)
+  exec_steps: 8       # executed before replanning (proposal: 8)
+  stride: 8           # training chunks start every `stride` steps of a demo
+  max_chunks: 64      # cap on chunks per episode (episodes are truncated beyond)
+
+data:
+  n_base: 200                 # demos per base task
+  n_new: 100                  # demos per new task (subsample later for the demo sweep)
+  n_modifier: 100             # demos per (modifier, base task)
+  post_success_steps: 8       # keep recording this many steps after success
+  require_mode_match: true    # drop demos whose path does not show the intended mode
+  max_attempt_factor: 6       # give up on a task after n * factor attempts
+  expert_noise: 0.05          # Gaussian action noise on the scripted expert
+  seed_offset: 1000000        # data seeds; eval uses eval.seed_offset (disjoint)
+  normalize_actions: true
+
+model:
+  z_dim: 8
+  w_dim: 64
+  c_emb: 16
+  hidden: 256
+  n_layers: 4
+  map_layers: 2
+  map_hidden: 128
+  mod_layers: 2
+  mod_hidden: 128
+  act: silu
+  head:
+    type: bspline             # bspline | raw
+    n_ctrl: 6
+    degree: 3
+  encoder:
+    hidden: 256
+    layers: 2
+    logvar_min: -8.0
+    logvar_max: 4.0
+  disc:
+    hidden: 256
+    layers: 3
+
+skill:
+  zk_dim: 4                   # 0 = no skill latent (TAIL-like ablation)
+  lora_rank: 8
+  lora_alpha: 8.0
+  lora_targets: [inp, blocks, out]   # which generator linears get LoRA
+  map_layers: 2
+  map_hidden: 128
+  mod_layers: 2
+  mod_hidden: 128
+
+train_base:
+  steps: 20000
+  batch: 64                   # episodes per batch (all chunks of each episode are used)
+  lr_g: 2.0e-4                # generator + encoder
+  lr_d: 2.0e-4
+  betas: [0.5, 0.999]
+  lam_adv: 0.1                # 1.0 collapsed on the toy (D wins); 0 = proposal fallback
+  lam_rec: 10.0
+  lam_lat: 0.5
+  lam_kl: 0.01
+  w_avg_samples: 4096
+  log_every: 200
+
+train_skill:
+  steps: 10000
+  batch: 64
+  lr: 2.0e-4
+  lr_d: 2.0e-4
+  betas: [0.5, 0.999]
+  lam_adv: 0.1
+  lam_rec: 10.0
+  lam_lat: 0.5
+  lam_kl: 0.01
+  lam_keep: 1.0               # modifier only, Eq. (3)
+  log_every: 200
+
+baselines:
+  replay_ratio: 0.5           # fraction of each batch drawn from old tasks
+
+eval:
+  n_runs: 50                  # rollouts per task (proposal: 50)
+  seeds: [0, 1, 2]            # training seeds (proposal: 3)
+  seed_offset: 900000000
+  n_fixed_z: 10               # fixed-z_k consistency: number of z_k samples
+  runs_per_z: 10              #   rollouts per fixed z_k
+  demo_sweep: [10, 25, 50, 100]

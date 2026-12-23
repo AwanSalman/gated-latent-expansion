@@ -1,0 +1,22 @@
+{
+ "path": "runs/sweep_skill/skl1.0/ours/push-wall/model.pt",
+ "type": "skill",
+ "new_task": {
+  "push-wall": {
+   "success": 0.58,
+   "n": 50,
+   "mode_counts": {
+    "-1": 4,
+    "0": 9,
+    "1": 16
+   },
+   "demo_modes": [
+    0,
+    1
+   ],
+   "coverage": 1.0,
+   "consistency": 0.6630952380952382,
+   "n_latents": 10
+  }
+ }
+}

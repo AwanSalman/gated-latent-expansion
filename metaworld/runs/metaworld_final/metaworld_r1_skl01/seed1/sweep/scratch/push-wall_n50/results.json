@@ -1,0 +1,24 @@
+{
+  "path": "runs/metaworld_r1_skl01/seed1/sweep/scratch/push-wall_n50/model.pt",
+  "type": "joint",
+  "old_tasks": {},
+  "old_success_mean": NaN,
+  "new_task": {
+    "push-wall": {
+      "success": 0.56,
+      "n": 50,
+      "mode_counts": {
+        "-1": 4,
+        "0": 7,
+        "1": 17
+      },
+      "demo_modes": [
+        0,
+        1
+      ],
+      "coverage": 1.0,
+      "consistency": 0.6714285714285715,
+      "n_latents": 10
+    }
+  }
+}

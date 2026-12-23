@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.hdf5
+*.h5
+.venv/
+/data/
+models/
+runs/*
+!metaworld/runs/

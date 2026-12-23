@@ -1,0 +1,9 @@
+{
+  "task": "keepout",
+  "successes": 183,
+  "trials": 256,
+  "success_rate": 0.71484375,
+  "full_frozen_split": true,
+  "policy": null,
+  "checkpoint": "runs/baselines/tail_keepout/inference.pt"
+}

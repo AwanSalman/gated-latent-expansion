@@ -1,0 +1,47 @@
+{
+  "path": "runs/sweep_base/kl0.03/seed0/base/model.pt",
+  "type": "base",
+  "old_tasks": {
+    "reach": {
+      "success": 0.74,
+      "n": 50
+    },
+    "push": {
+      "success": 0.52,
+      "n": 50
+    },
+    "pick-place": {
+      "success": 0.52,
+      "n": 50
+    },
+    "door-open": {
+      "success": 0.22,
+      "n": 50
+    },
+    "drawer-open": {
+      "success": 0.5,
+      "n": 50
+    },
+    "drawer-close": {
+      "success": 0.36,
+      "n": 50
+    },
+    "button-press-topdown": {
+      "success": 0.66,
+      "n": 50
+    },
+    "peg-insert-side": {
+      "success": 0.18,
+      "n": 50
+    },
+    "window-open": {
+      "success": 0.52,
+      "n": 50
+    },
+    "window-close": {
+      "success": 0.36,
+      "n": 50
+    }
+  },
+  "old_success_mean": 0.4580000000000001
+}

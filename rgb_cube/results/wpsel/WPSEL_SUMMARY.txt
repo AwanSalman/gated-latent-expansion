@@ -1,0 +1,24 @@
+Waypoint checkpoint selection on 128 development resets (64101101+, latent 71101), test /256.
+run          dev 1000/2000/3000   sel   test final  test sel  base final  base sel  step3000==old
+ours_s0      74/76/95             3000         200       200       None      None  True (166 tensors)
+ours_s1      29/73/73             3000         164       164       None      None  True (166 tensors)
+ours_s2      50/99/82             2000         179       185       None      None  True (166 tensors)
+tail_s0      68/91/101            3000         195       195       None      None  True (166 tensors)
+tail_s1      42/67/84             3000         171       171       None      None  True (166 tensors)
+tail_s2      64/103/86            2000         172       187       None      None  True (166 tensors)
+finetune_s0  4/56/73              3000         150       150        160       160  True (194 tensors)
+finetune_s1  1/16/61              3000         106       106        130       130  True (194 tensors)
+finetune_s2  71/85/90             3000         182       182        153       153  True (194 tensors)
+replay_s0    30/103/87            2000         175       189        219       226  True (194 tensors)
+replay_s1    14/49/61             3000         110       110        218       218  True (194 tensors)
+replay_s2    8/75/81              3000         166       166        211       211  True (194 tensors)
+dormctx_s0   39/72/99             3000         189       189       None      None  True (139 tensors)
+dormctx_s1   10/80/68             2000         142       162       None      None  True (139 tensors)
+dormctx_s2   15/91/81             2000         170       156       None      None  True (139 tensors)
+
+method    final                  selected               base final             base selected         
+ours      181.0 (18.1) = 70.7%   183.0 (18.1) = 71.5%   -                      -                     
+tail      179.3 (13.6) = 70.1%   184.3 (12.2) = 72.0%   -                      -                     
+finetune  146.0 (38.2) = 57.0%   146.0 (38.2) = 57.0%   147.7 (15.7) = 57.7%   147.7 (15.7) = 57.7%  
+replay    150.3 (35.2) = 58.7%   155.0 (40.6) = 60.5%   216.0 (4.4) = 84.4%    218.3 (7.5) = 85.3%   
+dormctx   167.0 (23.6) = 65.2%   169.0 (17.6) = 66.0%   -                      -                     

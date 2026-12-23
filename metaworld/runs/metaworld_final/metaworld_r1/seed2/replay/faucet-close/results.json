@@ -1,0 +1,73 @@
+{
+  "path": "runs/metaworld_r1/seed2/replay/faucet-close/model.pt",
+  "type": "joint",
+  "old_tasks": {
+    "reach": {
+      "success": 0.78,
+      "n": 50
+    },
+    "push": {
+      "success": 0.44,
+      "n": 50
+    },
+    "pick-place": {
+      "success": 0.66,
+      "n": 50
+    },
+    "door-open": {
+      "success": 0.54,
+      "n": 50
+    },
+    "drawer-open": {
+      "success": 0.84,
+      "n": 50
+    },
+    "drawer-close": {
+      "success": 0.56,
+      "n": 50
+    },
+    "button-press-topdown": {
+      "success": 0.88,
+      "n": 50
+    },
+    "peg-insert-side": {
+      "success": 0.3,
+      "n": 50
+    },
+    "window-open": {
+      "success": 0.92,
+      "n": 50
+    },
+    "window-close": {
+      "success": 0.6,
+      "n": 50
+    },
+    "hammer": {
+      "success": 0.34,
+      "n": 50
+    },
+    "push-wall": {
+      "success": 0.28,
+      "n": 50
+    }
+  },
+  "old_success_mean": 0.595,
+  "new_task": {
+    "faucet-close": {
+      "success": 0.56,
+      "n": 50,
+      "mode_counts": {
+        "-1": 5,
+        "0": 17,
+        "1": 6
+      },
+      "demo_modes": [
+        0,
+        1
+      ],
+      "coverage": 1.0,
+      "consistency": 0.8423469387755101,
+      "n_latents": 7
+    }
+  }
+}

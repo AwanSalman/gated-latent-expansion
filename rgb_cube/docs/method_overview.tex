@@ -1,0 +1,118 @@
+% Method overview: gated latent expansion of a frozen trajectory GAN.
+% Standalone so it compiles on its own; to use in the paper, copy the tikzpicture into a figure* environment
+% (needs \usepackage{tikz} and \usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}),
+% or include the compiled PDF with \includegraphics[width=\textwidth]{method_overview.pdf}.
+% Matches visual_latent16/adapters.py (GatedGenerator) with the shared-skill recipe:
+% rank-64 LoRA on input/blocks/output, per-block context modulation, output modulation,
+% skill code replaces the base code, hard binary gate.
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{times}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+
+\definecolor{frz}{RGB}{225,229,236}
+\definecolor{frzline}{RGB}{110,120,135}
+\definecolor{ada}{RGB}{253,226,196}
+\definecolor{adaline}{RGB}{214,110,20}
+\definecolor{inp}{RGB}{232,244,234}
+\definecolor{inpline}{RGB}{60,130,80}
+
+\tikzset{
+  >={Stealth[length=2.2mm]},
+  every node/.style={font=\footnotesize, align=center},
+  frozen/.style={draw=frzline, fill=frz, rounded corners=2pt, minimum height=8mm, inner sep=3pt, line width=.6pt},
+  adapter/.style={draw=adaline, fill=ada, rounded corners=2pt, minimum height=7mm, inner sep=3pt, line width=.7pt},
+  input/.style={draw=inpline, fill=inp, rounded corners=2pt, minimum height=8mm, inner sep=3pt, line width=.6pt},
+  arr/.style={->, line width=.7pt, draw=black!75},
+  aarr/.style={->, line width=.8pt, draw=adaline},
+  sarr/.style={->, line width=.6pt, draw=frzline},
+  gate/.style={circle, draw=adaline, fill=white, line width=.7pt, inner sep=0pt, minimum size=4.2mm, font=\scriptsize\bfseries},
+  region/.style={rounded corners=5pt, line width=.8pt},
+}
+
+\begin{document}
+\begin{tikzpicture}
+
+% ---------------- inputs ----------------
+\node[input, minimum width=26mm] (z)    at (1.3, 6.0) {Skill code $z\in\mathbb{R}^{16}$\\[-1pt]\scriptsize test: $z\sim\mathcal{N}(0,I)$};
+\node[input, minimum width=26mm] (rgb)  at (1.3, 4.0) {Scene RGB\\[-1pt]\scriptsize 2 views, unmarked};
+\node[input, minimum width=26mm] (ins)  at (1.3, 1.5) {Instruction RGB\\[-1pt]\scriptsize marker / keep-out zone};
+
+% ---------------- encoders ----------------
+\node[frozen, minimum width=22mm] (venc) at (4.55, 4.0) {Vision encoder\\[-1pt]\scriptsize (frozen, recurrent)};
+\node[adapter, minimum width=22mm] (senc) at (4.55, 1.5) {Skill vision\\[-1pt]encoder};
+
+% ---------------- frozen generator ----------------
+\node[frozen, minimum width=40mm] (map) at (10.35, 6.0) {Mapping network $f$};
+\node[frozen, minimum width=13mm] (inl) at (7.3, 4.0) {Input\\[-1pt]layer};
+\node[frozen, minimum width=13mm] (b1)  at (9.0, 4.0) {Block 1};
+\node                              (dots) at (10.35, 4.0) {$\cdots$};
+\node[frozen, minimum width=13mm] (b4)  at (11.7, 4.0) {Block 4};
+\node[frozen, minimum width=13mm] (out) at (13.4, 4.0) {Action\\[-1pt]head};
+
+% ---------------- adapter terms ----------------
+\node[adapter, minimum width=13mm, font=\scriptsize] (lin) at (7.3, 2.55) {LoRA};
+\node[adapter, minimum width=13mm, font=\scriptsize] (l1)  at (9.0, 2.55) {LoRA +\\[-2pt]mod.};
+\node[adapter, minimum width=13mm, font=\scriptsize] (l4)  at (11.7, 2.55) {LoRA +\\[-2pt]mod.};
+\node[adapter, minimum width=13mm, font=\scriptsize] (lo)  at (13.4, 2.55) {LoRA +\\[-2pt]mod.};
+\node[adapter, minimum width=20mm] (ctx) at (9.0, 0.95) {Context network $h(s,c,z)$};
+
+% ---------------- output ----------------
+\node[input, minimum width=22mm] (act) at (16.0, 4.0) {Action chunk\\[-1pt]\scriptsize $16$ steps $\times$ 5 (tanh)};
+
+% ---------------- regions ----------------
+\begin{scope}[on background layer]
+  \node[region, draw=frzline, fill=frz!45, fit=(map)(inl)(b4)(out), inner xsep=7pt, inner ysep=9pt,
+        label={[font=\footnotesize\bfseries, text=frzline, anchor=south west]north west:Frozen trajectory GAN generator (shared, never updated)}] (G) {};
+  \node[region, draw=adaline, dashed, fill=ada!35, fit=(senc)(lin)(lo)(ctx), inner xsep=7pt, inner ysep=7pt,
+        label={[font=\footnotesize\bfseries, text=adaline, anchor=north west]south west:Skill adapter (trainable, one per skill)}] (A) {};
+\end{scope}
+
+% ---------------- main data flow ----------------
+\draw[arr] (rgb) -- (venc);
+\draw[arr] (venc) -- node[above, font=\scriptsize]{$s$} (inl);
+\draw[arr] (inl) -- (b1);
+\draw[arr] (b1) -- (dots);
+\draw[arr] (dots) -- (b4);
+\draw[arr] (b4) -- (out);
+\draw[arr] (out) -- (act);
+\draw[arr] (ins) -- (senc);
+
+% skill code replaces the base code and goes through the frozen mapping
+\draw[arr] (z) -- node[above, font=\scriptsize, pos=.42]{replaces the base code} (map);
+\draw[sarr] (map.south -| b1) -- node[right, font=\scriptsize, pos=.45]{style $w$} (b1.north);
+\draw[sarr] (map.south -| b4) -- (b4.north);
+
+% context network inputs: s (from the vision encoder), c (skill vision), z (skill code)
+\draw[aarr] (6.3, 4.0) -- (6.3, 1.1) -- (ctx.west |- 0, 1.1);
+\node[font=\scriptsize, text=adaline, anchor=west] at (6.3, 1.9) {$s$};
+\draw[aarr] (senc.east) -- (5.95, 1.5) -- (5.95, 0.95) -- (ctx.west);
+\node[font=\scriptsize, text=adaline, anchor=south] at (5.75, 1.5) {$c$};
+\draw[aarr] (3.0, 6.0) -- (3.0, 0.8) -- (ctx.west |- 0, 0.8);
+\fill[black!75] (3.0, 6.0) circle (1.1pt);
+\fill[adaline] (6.3, 4.0) circle (1.1pt);
+\node[font=\scriptsize, text=adaline, anchor=east] at (3.0, 2.7) {$z$};
+
+% cond bus to every adapted layer
+\draw[aarr] (ctx.east) -| (lo.south);
+\draw[aarr] (ctx.north -| l1) -- (l1.south);
+\draw[aarr] (ctx.east -| l4) -- (l4.south);
+
+% adapter contributions, each scaled by the hard gate g
+\foreach \lo/\fr in {lin/inl, l1/b1, l4/b4, lo/out} {
+  \draw[aarr] (\lo.north) -- node[gate, pos=.5]{$g$} (\fr.south);
+}
+
+% ---------------- gate legend and training box ----------------
+\node[draw=adaline, fill=white, rounded corners=2pt, text width=38mm, align=left, inner sep=4pt, line width=.6pt,
+      anchor=north west] (gl) at (14.55, 3.25)
+  {\raggedright \tikz[baseline=-.6ex]\node[gate]{$g$};\ \textbf{Skill switch} $g\in\{0,1\}$, set by the requested skill.
+   $g=0$: every adapter term vanishes and the output is \emph{bitwise} the frozen base (zero forgetting).};
+
+\node[draw=black!40, fill=black!3, rounded corners=2pt, text width=38mm, align=left, inner sep=4pt, line width=.5pt,
+      anchor=north west, font=\scriptsize] (tr) at ([yshift=-1.5mm]gl.south west)
+  {\raggedright \textbf{Training (adapter only):} reconstruction + KL of $q(z\,|\,\text{demo})$ to $\mathcal{N}(0,I)$
+   + RGB-conditioned adversarial loss + latent cycle + preservation w.r.t.\ the frozen base.};
+
+\end{tikzpicture}
+\end{document}

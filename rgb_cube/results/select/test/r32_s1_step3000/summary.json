@@ -1,0 +1,9 @@
+{
+  "task": "keepout",
+  "successes": 168,
+  "trials": 256,
+  "success_rate": 0.65625,
+  "full_frozen_split": true,
+  "policy": null,
+  "checkpoint": "runs/baselines/rank/ours_r32_s1/step_003000.pt"
+}

@@ -1,0 +1,14 @@
+{
+  "task": "waypoint",
+  "successes": 100,
+  "trials": 128,
+  "latent_seed": 71101,
+  "reset_seeds": [
+    64101101,
+    64101228
+  ],
+  "development_only": true,
+  "seconds": 174.58852516300976,
+  "checkpoint": "runs/baselines/dorm/dormctx_a1_waypoint/inference.pt",
+  "policy": null
+}

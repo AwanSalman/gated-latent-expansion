@@ -1,0 +1,154 @@
+domain: metaworld
+data_dir: data/metaworld
+run_dir: runs/metaworld_r1
+device: auto
+seed: 0
+chunk:
+  horizon: 16
+  exec_steps: 8
+  stride: 8
+  max_chunks: 64
+data:
+  n_base: 200
+  n_new: 100
+  n_modifier: 100
+  post_success_steps: 8
+  require_mode_match: true
+  max_attempt_factor: 6
+  expert_noise: 0.05
+  seed_offset: 1000000
+  normalize_actions: true
+model:
+  z_dim: 8
+  w_dim: 64
+  c_emb: 16
+  hidden: 256
+  n_layers: 4
+  map_layers: 2
+  map_hidden: 128
+  mod_layers: 2
+  mod_hidden: 128
+  act: silu
+  head:
+    type: bspline
+    n_ctrl: 6
+    degree: 3
+  encoder:
+    hidden: 256
+    layers: 2
+    logvar_min: -8.0
+    logvar_max: 4.0
+  disc:
+    hidden: 256
+    layers: 3
+skill:
+  zk_dim: 4
+  lora_rank: 8
+  lora_alpha: 8.0
+  lora_targets:
+  - inp
+  - blocks
+  - out
+  map_layers: 2
+  map_hidden: 128
+  mod_layers: 2
+  mod_hidden: 128
+train_base:
+  steps: 20000
+  batch: 64
+  lr_g: 0.0002
+  lr_d: 0.0002
+  betas:
+  - 0.5
+  - 0.999
+  lam_adv: 0.1
+  lam_rec: 10.0
+  lam_lat: 0.5
+  lam_kl: 0.03
+  w_avg_samples: 4096
+  log_every: 200
+  r1_gamma: 10
+train_skill:
+  steps: 10000
+  batch: 64
+  lr: 0.0002
+  lr_d: 0.0002
+  betas:
+  - 0.5
+  - 0.999
+  lam_adv: 0.1
+  lam_rec: 10.0
+  lam_lat: 0.5
+  lam_kl: 0.03
+  lam_keep: 0.1
+  log_every: 200
+  r1_gamma: 10
+baselines:
+  replay_ratio: 0.5
+eval:
+  n_runs: 50
+  seeds:
+  - 0
+  - 1
+  - 2
+  seed_offset: 900000000
+  n_fixed_z: 10
+  runs_per_z: 10
+  demo_sweep:
+  - 10
+  - 25
+  - 50
+  - 100
+tasks:
+  base:
+  - reach
+  - push
+  - pick-place
+  - door-open
+  - drawer-open
+  - drawer-close
+  - button-press-topdown
+  - peg-insert-side
+  - window-open
+  - window-close
+  new:
+  - hammer
+  - push-wall
+  - faucet-close
+  - push-back
+  modifier:
+    name: keepout
+    base_tasks:
+    - reach
+    - door-open
+    - button-press-topdown
+    - drawer-close
+env:
+  max_steps: 300
+  state_layout: positions
+  move_gain: 10.0
+  mode_along_max: 0.8
+  mode_thresh: 0.03
+  mode_height_thresh: 0.05
+  via:
+    frac_min: 0.4
+    frac_max: 0.6
+    lateral_min: 0.06
+    lateral_max: 0.1
+    zone_margin_min: 0.03
+    zone_margin_max: 0.05
+    reach_tol: 0.02
+    max_steps: 40
+    n_height_modes: 1
+    heights:
+    - 0.0
+    - 0.08
+  zone:
+    approach_only: true
+    approach_tol: 0.05
+    path_frac_min: 0.3
+    path_frac_max: 0.5
+    radius_min: 0.025
+    radius_max: 0.04
+    clearance: 0.02
+    min_path_len: 0.07

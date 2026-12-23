@@ -1,0 +1,1 @@
+{"mode": "shared_generator", "skill": "runs/baselines/replay_keepout/inference.pt", "skill_base": "models/base.pt"}

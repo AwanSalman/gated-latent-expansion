@@ -1,0 +1,42 @@
+domain: metaworld
+data_dir: data/metaworld
+run_dir: runs/metaworld
+
+tasks:
+  base: [reach, push, pick-place, door-open, drawer-open, drawer-close,
+         button-press-topdown, peg-insert-side, window-open, window-close]   # MT10
+  new: [hammer, push-wall, faucet-close, push-back]   # Continual World tasks not in MT10
+  modifier:
+    name: keepout
+    base_tasks: [reach, door-open, button-press-topdown, drawer-close]  # push/pick-place paths too short for a zone
+
+env:
+  max_steps: 300
+  state_layout: positions     # positions (13-D) | current (21-D) | full (39-D)
+  move_gain: 10.0             # P-gain toward via-points (scripted policies use 10)
+  mode_along_max: 0.8         # only the first 80% of start->target counts for the mode
+  mode_thresh: 0.03           # m; lateral bulge needed to call a mode
+  mode_height_thresh: 0.05
+  via:
+    frac_min: 0.4
+    frac_max: 0.6
+    lateral_min: 0.06
+    lateral_max: 0.10
+    zone_margin_min: 0.03
+    zone_margin_max: 0.05
+    reach_tol: 0.02
+    max_steps: 40
+    n_height_modes: 1         # 2 = also a low/high via-point (4 modes)
+    heights: [0.0, 0.08]      # height offsets used when n_height_modes = 2
+  zone:
+    approach_only: true      # place the zone on the approach to the object/target
+    approach_tol: 0.05
+    path_frac_min: 0.3
+    path_frac_max: 0.5
+    radius_min: 0.025
+    radius_max: 0.04
+    clearance: 0.02
+    min_path_len: 0.07          # xy length of the approach path
+
+data:
+  expert_noise: 0.05

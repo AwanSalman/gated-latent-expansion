@@ -1,0 +1,53 @@
+domain: toy
+data_dir: data/toy
+run_dir: runs/toy
+
+tasks:
+  base: [reach, push]
+  new: [circle]
+  modifier:
+    name: keepout
+    base_tasks: [reach, push]
+
+env:
+  max_steps: 150
+  step_size: 0.05
+  min_dist: 0.8
+  push_min_dist: 0.35
+  push_max_dist: 0.7
+  contact_radius: 0.08
+  reach_tol: 0.05
+  push_tol: 0.07
+  circle_radius: 0.3
+  circle_inner: 0.12
+  circle_outer: 0.6
+  mode_along_max: 0.8         # only the first 80% of start->target counts for the mode
+  mode_thresh: 0.08
+  via:
+    frac_min: 0.4
+    frac_max: 0.6
+    lateral_min: 0.2
+    lateral_max: 0.35
+    zone_margin_min: 0.06
+    zone_margin_max: 0.12
+    reach_tol: 0.04
+    max_steps: 60
+    n_height_modes: 1
+    heights: [0.0]
+  zone:
+    approach_only: true      # place the zone on the approach to the object/target
+    approach_tol: 0.15
+    path_frac_min: 0.4
+    path_frac_max: 0.6
+    radius_min: 0.12
+    radius_max: 0.18
+    clearance: 0.05
+    min_path_len: 0.5
+
+data:
+  expert_noise: 0.1
+
+train_base:
+  steps: 15000
+train_skill:
+  steps: 8000

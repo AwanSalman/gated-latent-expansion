@@ -1,0 +1,9 @@
+{
+  "task": "base",
+  "successes": 225,
+  "trials": 256,
+  "success_rate": 0.87890625,
+  "full_frozen_split": true,
+  "policy": "baselines.domain_expansion.policy:build",
+  "checkpoint": "models/domain_expansion/cube-keepout-full.pt"
+}

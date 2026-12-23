@@ -1,0 +1,9 @@
+{
+  "task": "base",
+  "successes": 32,
+  "trials": 256,
+  "success_rate": 0.125,
+  "full_frozen_split": true,
+  "policy": "rgb_baselines.policy:build",
+  "checkpoint": "runs/baselines/select/specs/finetune_s2_step3000_base.json"
+}

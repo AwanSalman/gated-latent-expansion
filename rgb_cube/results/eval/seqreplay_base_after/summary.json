@@ -1,0 +1,9 @@
+{
+  "task": "base",
+  "successes": 227,
+  "trials": 256,
+  "success_rate": 0.88671875,
+  "full_frozen_split": true,
+  "policy": "rgb_baselines.policy:build",
+  "checkpoint": "runs/baselines/specs/seqreplay_base_after.json"
+}

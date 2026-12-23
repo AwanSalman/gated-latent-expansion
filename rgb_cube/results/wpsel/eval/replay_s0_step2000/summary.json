@@ -1,0 +1,9 @@
+{
+  "task": "waypoint",
+  "successes": 189,
+  "trials": 256,
+  "success_rate": 0.73828125,
+  "full_frozen_split": true,
+  "policy": null,
+  "checkpoint": "/home/salman/dgn_rgb/runs/baselines/wpsel/replay_s0/step_002000.pt"
+}

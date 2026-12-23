@@ -1,0 +1,24 @@
+{
+  "path": "runs/metaworld_r1_skl01/seed1/scratch/push-back/model.pt",
+  "type": "joint",
+  "old_tasks": {},
+  "old_success_mean": NaN,
+  "new_task": {
+    "push-back": {
+      "success": 0.54,
+      "n": 50,
+      "mode_counts": {
+        "-1": 5,
+        "0": 9,
+        "1": 13
+      },
+      "demo_modes": [
+        0,
+        1
+      ],
+      "coverage": 1.0,
+      "consistency": 0.6701190476190476,
+      "n_latents": 10
+    }
+  }
+}

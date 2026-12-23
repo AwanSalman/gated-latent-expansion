@@ -1,0 +1,5 @@
+DoRM + context, alpha = 1, 3 seeds (Waypoint 44/1044/2044, Keepout 43/1043/2043), test /256
+waypoint final          [189, 142, 170]  mean 167.0 (sd 23.6)
+keepout  final          [140, 126, 124]  mean 130.0 (sd 8.7)
+keepout  selected step  [140, 142, 160]  mean 147.3 (sd 11.0)
+compare: ours waypoint 181.0 (18.1); keepout final 145.0 (27.2), selected 175.7 (8.6)

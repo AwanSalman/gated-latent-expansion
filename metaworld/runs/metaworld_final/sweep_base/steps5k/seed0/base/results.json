@@ -1,0 +1,47 @@
+{
+  "path": "runs/sweep_base/steps5k/seed0/base/model.pt",
+  "type": "base",
+  "old_tasks": {
+    "reach": {
+      "success": 0.54,
+      "n": 50
+    },
+    "push": {
+      "success": 0.44,
+      "n": 50
+    },
+    "pick-place": {
+      "success": 0.76,
+      "n": 50
+    },
+    "door-open": {
+      "success": 0.88,
+      "n": 50
+    },
+    "drawer-open": {
+      "success": 0.52,
+      "n": 50
+    },
+    "drawer-close": {
+      "success": 0.84,
+      "n": 50
+    },
+    "button-press-topdown": {
+      "success": 0.8,
+      "n": 50
+    },
+    "peg-insert-side": {
+      "success": 0.12,
+      "n": 50
+    },
+    "window-open": {
+      "success": 0.58,
+      "n": 50
+    },
+    "window-close": {
+      "success": 0.52,
+      "n": 50
+    }
+  },
+  "old_success_mean": 0.6
+}

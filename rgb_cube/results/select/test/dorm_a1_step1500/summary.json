@@ -1,0 +1,9 @@
+{
+  "task": "keepout",
+  "successes": 101,
+  "trials": 256,
+  "success_rate": 0.39453125,
+  "full_frozen_split": true,
+  "policy": null,
+  "checkpoint": "runs/baselines/dorm/dorm_a1_keepout/step_001500.pt"
+}

@@ -1,0 +1,9 @@
+{
+  "task": "keepout",
+  "successes": 208,
+  "trials": 256,
+  "success_rate": 0.8125,
+  "full_frozen_split": true,
+  "policy": null,
+  "checkpoint": "runs/baselines/seqreplay_keepout/inference.pt"
+}

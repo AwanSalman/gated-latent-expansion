@@ -1,0 +1,1 @@
+{"data": "data/base/data", "weight": 1.0, "batch": 8, "loss": "legacy reconstruction through the shared generator, codes from the frozen base encoder", "skill_replay": null, "skill_loss": "earlier skill's demos through its frozen add-ons + the shared generator, codes from its frozen encoder"}

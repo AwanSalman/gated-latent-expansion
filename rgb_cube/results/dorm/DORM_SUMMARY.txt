@@ -1,0 +1,8 @@
+DoRM on RGB Cube, /256, released seeds (Waypoint 44, Keepout 43); ours/tail = seed-0 runs
+variant         waypoint  keepout
+dorm_a1                0      107
+dorm_a01               0      106
+dormctx_a1           189      140
+dormctx_a01           73      138
+ours                 200      174
+tail                 195      183
