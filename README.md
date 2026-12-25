@@ -10,6 +10,9 @@ every layer, plus the skill's own latent code and encoder. Every adapter term is
 skill switch `g`. With `g = 0` the policy is the frozen base, bit for bit, so earlier skills cannot be
 forgotten and no old data is stored.
 
+All models (trajectory GAN, adapters and baselines) are implemented in **PyTorch** (`torch>=2.1`);
+MuJoCo, Meta-World and gymnasium are used only as simulators.
+
 ## Layout
 
 | Folder | Contents |
@@ -30,8 +33,11 @@ Checkpoints and datasets are not stored in this repository. Result summaries (JS
 | Table II, DoRM and DoRM+ctx | `patches/dorm_patch.py`; `scripts/run_dorm.sh`, `run_dorm2.sh`, `run_dorm2b.sh`, `run_dorm_eval.sh` | `rgb_cube/results/dorm/`, `results/dorm2/` |
 | Table II, Domain Expansion | Hakan's implementation in GanExpansion (`baselines/domain_expansion`), evaluated with our renderer in `scripts/run_seeds.sh` | `rgb_cube/results/domain_expansion/` |
 | Table III (Waypoint then Keepout) | `scripts/run_baselines2.sh` (sequential fine-tuning), `scripts/run_seqreplay.sh` | `rgb_cube/results/seq_keepout/`, `results/seqreplay_keepout/` |
-| Table IV and latent analysis | `rgb_baselines/diversity.py`, `patches/diversity_patch.py`; `scripts/run_diversity.sh`, `run_div.sh`, `run_div64.sh`, `run_divabl.sh`, `run_wpdiv.sh`, `run_latent_sweep.sh` | `rgb_cube/results/diversity/`, `div/`, `div64/`, `divabl/`, `latent_sweep/` |
+| Table IV (adapter ablation, rank sweep) and the release's latent analysis | Hakan's GanExpansion study (`waypoint_ablations/`, `latent_analysis/`) | GanExpansion `waypoint_ablations/results/`, `latent_analysis/` |
+| Table V and the latent analysis | `rgb_baselines/diversity.py`, `patches/diversity_patch.py`; `scripts/run_diversity.sh`, `run_div.sh`, `run_div64.sh`, `run_divabl.sh`, `run_wpdiv.sh`, `run_latent_sweep.sh` | `rgb_cube/results/diversity/`, `div/`, `div64/`, `divabl/`, `latent_sweep/` |
 | Adapter rank 32 vs. 64 (Keepout) | `scripts/run_rank.sh` | `rgb_cube/results/rank/`, `results/select/` |
+| Fig. 4 (success and failure episodes) | `rgb_cube/tools/render_cases.py` (re-runs single test episodes and saves camera frames) | frames are re-rendered, not stored |
+| Fig. 5 (Keepout cube paths) | `rgb_cube/tools/keepout_paths.py` (records full cube paths for the 8 skill codes of chosen scenes) | paths are re-computed, not stored |
 
 ## Quick start
 

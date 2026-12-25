@@ -1,6 +1,6 @@
 # RGB Cube experiments
 
-These files extend [GanExpansion](https://github.com/hakanmuluk/GanExpansion) (Hakan Muluk), which
+All code is PyTorch. These files extend [GanExpansion](https://github.com/hakanmuluk/GanExpansion) (Hakan Muluk), which
 provides the RGB Cube benchmark, the renderer, the frozen base policy (`models/base.pt`), the gated
 adapter (`visual_latent16/adapters.py`) and the Domain Expansion baseline. This folder adds the
 baselines and analyses used in the paper.
@@ -15,6 +15,8 @@ baselines and analyses used in the paper.
 | `preload/sitecustomize.py` | Imports triton before Mesa GL loads; without it the renderer segfaults on our server. |
 | `scripts/` | The exact shell scripts used for each experiment (see the table in the top-level README). |
 | `tools/dorm_check.py` | Sanity check for the DoRM mode. |
+| `tools/render_cases.py` | Re-runs single test episodes (same reset seeds and codes as the evaluation, outcome checked against the records) and saves the camera frames for the paper's Fig. 4. |
+| `tools/keepout_paths.py` | Records the full cube path for 8 skill codes in chosen Keepout scenes, for the paper's Fig. 5. |
 | `results/` | Summaries of every evaluation (per-episode `records.json` files left out). |
 | `docs/` | Method overview figure (TikZ source and PDF). |
 
@@ -26,7 +28,7 @@ cd dgn_rgb && git checkout 7e5c38e
 # Follow GanExpansion's README "Set up and download assets" (Python/CUDA environment in .venv,
 # released checkpoints including models/base.pt).
 git apply /path/to/gated-latent-expansion/rgb_cube/patches/ganexpansion_7e5c38e.diff
-cp -r /path/to/gated-latent-expansion/rgb_cube/{rgb_baselines,preload} .
+cp -r /path/to/gated-latent-expansion/rgb_cube/{rgb_baselines,preload,tools} .
 cp /path/to/gated-latent-expansion/rgb_cube/scripts/*.sh .
 
 export PYTHONPATH=$PWD/preload MUJOCO_GL=egl PYOPENGL_PLATFORM=egl LP_NUM_THREADS=1
