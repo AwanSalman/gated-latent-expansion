@@ -20,14 +20,17 @@ JSON/CSV/YAML files. Checkpoints are not stored here.
 
 ## Main results (`metaworld_r1_skl01`, mean over 3 seeds and 4 new tasks)
 
-| Method | New-task success | MT10 success after the new skill (base 92.6%) | Coverage | Fixed-z consistency |
+| Method | New-task success | MT10 success right after each new skill (base 92.6%) | Coverage | Fixed-z consistency |
 |---|---|---|---|---|
 | Ours (gated adapter + new latent) | 67% | 92.6% | 0.92 | 0.85 |
-| TAIL-like (`no_zk`) | 76% | 92.6% | 0.88 | — |
-| Replay | 70% | 92-95% | 1.00 | 0.83 |
+| No z_k (`no_zk`, TAIL-like) | 76% | 92.6% | 0.88 | — |
+| Replay | 70% | 93-96% | 1.00 | 0.83 |
 | Scratch | 67% | n/a | 1.00 | 0.78 |
-| Fine-tuning | 57% | 5-9% | 1.00 | 0.81 |
+| Fine-tuning | 57% | 5-10% | 1.00 | 0.81 |
 
+- Fine-tuning and replay learn the four tasks in sequence; "MT10" here means the
+  ten base tasks only (per-step values and the earlier new tasks are in the
+  top-level README).
 - The keep-out modifier was not learned: the entry rate equals the base's
   for ours and `no_zk` (lam_keep 1, 0.3, 0.1 and 0 tried on seed 0).
 - Demonstrations sweep (`metaworld_r1_skl01/seed*/sweep`), mean new-task

@@ -46,6 +46,8 @@ can be changed without editing code. **Bold** = the current default.
 - Losses: ℓ1 reconstruction and latent recovery, KL, non-saturating GAN loss.
   - Latent recovery trains G only, as in BicycleGAN.
   - Weights: rec **10**, lat **0.5**, KL **0.01**, adv **0.1**.
+    The paper's Meta-World runs override KL (0.03 base, 0.1 skills) and add an R1 penalty
+    (`r1_gamma` 10); see `runs/metaworld_final/README.md`.
     With adv 1.0 the toy base model collapsed: D won and success dropped to 0 by 4k steps.
   - `lam_adv: 0` is the proposal's fallback (no GAN loss).
 - L_lat uses the **demo states** (open loop), not simulator rollouts.

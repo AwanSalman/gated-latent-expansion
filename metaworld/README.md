@@ -38,10 +38,13 @@ python scripts/eval.py runs/toy/seed0/ours/circle/model.pt
 ```
 
 ## Full protocol
+The paper's results use the settings below (R1 penalty and KL weights; see
+[runs/metaworld_final/README.md](runs/metaworld_final/README.md)). Without them the base reaches only 26–32% MT10 success.
 ```bash
+SET="train_base.lam_kl=0.03 train_base.r1_gamma=10 train_skill.lam_kl=0.1 train_skill.r1_gamma=10"
 python scripts/collect_data.py   --config configs/metaworld.yaml
-python scripts/run_experiments.py --config configs/metaworld.yaml          # all seeds, all stages
-python scripts/run_experiments.py --config configs/metaworld.yaml --seeds 1 --stages base new
+python scripts/run_experiments.py --config configs/metaworld.yaml --set $SET          # all seeds, all stages
+python scripts/run_experiments.py --config configs/metaworld.yaml --seeds 1 --stages base new --set $SET
 python scripts/summarize.py runs/metaworld                                   # table + summary.csv
 ```
 `run_experiments.py` skips models and results that already exist, so you can run stages

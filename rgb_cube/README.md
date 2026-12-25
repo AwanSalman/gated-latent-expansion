@@ -15,8 +15,8 @@ baselines and analyses used in the paper.
 | `preload/sitecustomize.py` | Imports triton before Mesa GL loads; without it the renderer segfaults on our server. |
 | `scripts/` | The exact shell scripts used for each experiment (see the table in the top-level README). |
 | `tools/dorm_check.py` | Sanity check for the DoRM mode. |
-| `tools/render_cases.py` | Re-runs single test episodes (same reset seeds and codes as the evaluation, outcome checked against the records) and saves the camera frames for the paper's Fig. 4. |
-| `tools/keepout_paths.py` | Records the full cube path for 8 skill codes in chosen Keepout scenes, for the paper's Fig. 5. |
+| `tools/render_cases.py` | Re-runs single test episodes (same reset seeds and codes as the evaluation, outcome checked against the records) and saves the camera frames for the paper's figure of success and failure episodes. |
+| `tools/keepout_paths.py` | Records the full cube path for 8 skill codes in chosen Keepout scenes, for the paper's top-down cube-path figure. |
 | `results/` | Summaries of every evaluation (per-episode `records.json` files left out). |
 | `docs/` | Method overview figure (TikZ source and PDF). |
 
@@ -31,7 +31,7 @@ git apply /path/to/gated-latent-expansion/rgb_cube/patches/ganexpansion_7e5c38e.
 cp -r /path/to/gated-latent-expansion/rgb_cube/{rgb_baselines,preload,tools} .
 cp /path/to/gated-latent-expansion/rgb_cube/scripts/*.sh .
 
-export PYTHONPATH=$PWD/preload MUJOCO_GL=egl PYOPENGL_PLATFORM=egl LP_NUM_THREADS=1
+export PYTHONPATH=$PWD/preload:$PWD MUJOCO_GL=egl PYOPENGL_PLATFORM=egl LP_NUM_THREADS=1
 bash gen_data.sh        # renders the Waypoint and Keepout training data into data/
 bash gen_base.sh        # renders the base-task data (needed by replay); ALLOW_SOFTWARE_GL=1 for non-NVIDIA EGL
 bash smoke_baselines.sh # tiny training runs and 4-case evaluations of every method
