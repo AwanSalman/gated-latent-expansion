@@ -22,6 +22,44 @@ MuJoCo, Meta-World and gymnasium are used only as simulators.
 
 Checkpoints and datasets are not stored in this repository. Result summaries (JSON/CSV/TXT) are.
 
+## Main results
+
+Success rates (%). "Base after" is the success on the original task after the new skill is learned;
+with the switch off our policy is the frozen base, so it keeps the base score exactly.
+
+**Meta-World** (state inputs; mean over 3 seeds and the 4 new tasks; frozen base: 92.6% on MT10)
+
+| Method | Uses old data | New task | MT10 after |
+|---|---|---|---|
+| Ours | no | 67.2 | 92.6 (exact) |
+| No z_k (deterministic adapter) | no | 75.8 | 92.6 (exact) |
+| Fine-tuning | no | 56.6 | 6.6 |
+| Replay | yes | 69.8 | 93.7 |
+| Scratch (new task only) | – | 67.3 | – |
+
+**RGB Cube** (two cameras; 256 test cases; mean ± s.d. over 3 seeds at the step selected on validation
+cases, † = one run at the final step; frozen base: 83.2%)
+
+| Method | Uses old data | Waypoint | Keepout | Base after (Waypoint / Keepout) |
+|---|---|---|---|---|
+| Ours | no | 71.5 ± 7.1 | 68.6 ± 3.4 | 83.2 / 83.2 (exact) |
+| No z_k | no | 72.0 ± 4.8 | 68.4 ± 2.7 | 83.2 / 83.2 (exact) |
+| Fine-tuning | no | 57.0 ± 14.9 | 68.2 ± 3.6 | 57.7 / 9.6 |
+| DoRM+ctx | no | 66.0 ± 6.9 | 57.5 ± 4.3 | 83.2 / 83.2 (exact) |
+| Domain Expansion, source-free† | no | 53.5 | 75.4 | 38.3 / 33.6 |
+| Replay | yes | 60.5 ± 15.9 | 68.0 ± 7.2 | 85.3 / 82.3 |
+| Domain Expansion, full† | yes | 63.3 | 87.9 | 87.5 / 87.9 |
+
+**Learning two skills in sequence** (RGB Cube, Waypoint then Keepout, seed 0): our two adapters keep
+Waypoint at 78.1% and the base at 83.2% exactly; sequential fine-tuning drops them to 1.2% and 10.9%.
+
+**Adapter ablation** (Waypoint, from the GanExpansion study, 3 seeds): full adapter 75.7 ± 2.7, without the
+low-rank updates 67.8 ± 1.8, without the modulations 72.1 ± 1.5.
+
+The full tables, with final-step scores and every baseline, are in the paper.
+[`rgb_cube/results/SUMMARY.txt`](rgb_cube/results/SUMMARY.txt) lists **seed 0 only** (final step), so
+its numbers differ from the 3-seed means above.
+
 ## Where each result in the paper comes from
 
 | Paper | Code | Results |
