@@ -17,7 +17,7 @@ MuJoCo, Meta-World and gymnasium are used only as simulators.
 
 | Folder | Contents |
 |---|---|
-| [`metaworld/`](metaworld/) | Trajectory GAN, gated adapter, baselines (fine-tuning, replay, scratch, no-z_k/TAIL-like) and evaluation for the 2D toy task and state-based Meta-World (MT10 base, 4 new tasks, keep-out modifier). Copied from the group's DGN-Project repository, branch `metaworld-results`, commit `3cf66b2`. |
+| [`metaworld/`](metaworld/) | Trajectory GAN, gated adapter, baselines (fine-tuning, replay, scratch, no-z_k/TAIL-like) and evaluation for the 2D toy task and state-based Meta-World (MT10 base, 4 new tasks, keep-out modifier). Copied from the group's DGN-Project repository, branch `metaworld-results`, commit `3cf66b2`, without its `docs/` folder (a robotics primer for the group). |
 | [`rgb_cube/`](rgb_cube/) | RGB Cube experiments (two cameras, Waypoint and Keepout skills): our baselines, checkpoint selection, DoRM, diversity analysis and run scripts. Runs on top of [GanExpansion](https://github.com/hakanmuluk/GanExpansion) at commit `7e5c38e`; see [`rgb_cube/README.md`](rgb_cube/README.md). |
 
 Checkpoints and datasets are not stored in this repository. Result summaries (JSON/CSV/TXT) are.
