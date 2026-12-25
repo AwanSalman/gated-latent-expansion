@@ -100,9 +100,6 @@ Other Meta-World results:
   and ours reached only about 22% on the new tasks (`runs/metaworld_final/metaworld_r1/`); the skill
   KL weight 0.1 fixes this.
 
-Per-model numbers: [`summary_r2.txt`](metaworld/runs/metaworld_final/server_scripts_and_summaries/summary_r2.txt);
-details in [`metaworld/runs/metaworld_final/README.md`](metaworld/runs/metaworld_final/README.md).
-
 ### RGB Cube, final and selected steps
 
 Success (%) on 256 test cases, mean ± s.d. over 3 seeds († one run). "Final": last training step;
@@ -119,11 +116,6 @@ its final checkpoint.
 | Domain Expansion, source-free† | 53.5 | – | 75.4 | – |
 | Replay | 58.7 ± 13.8 | 60.5 ± 15.9 | 60.8 ± 13.5 | 68.0 ± 7.2 |
 | Domain Expansion, full† | 63.3 | – | 87.9 | – |
-
-Per-seed counts: [`results/seeds/SEEDS_SUMMARY.txt`](rgb_cube/results/seeds/SEEDS_SUMMARY.txt),
-[`results/select/SELECT_SUMMARY.txt`](rgb_cube/results/select/SELECT_SUMMARY.txt) (Keepout),
-[`results/wpsel/WPSEL_SUMMARY.txt`](rgb_cube/results/wpsel/WPSEL_SUMMARY.txt) (Waypoint),
-[`results/dorm2/DORM2_SUMMARY.txt`](rgb_cube/results/dorm2/DORM2_SUMMARY.txt) (DoRM+ctx).
 
 **Adapter rank on Keepout** (3 seeds): rank 32 gives 56.1% final and 68.1% selected, rank 64 (the
 released setting) 56.6% and 68.6%.
@@ -154,11 +146,6 @@ different codes are.
   ones); only 11% of our adapter's successful paths do (fine-tuning: 19%).
 - On Waypoint, changing the code moves the cube path by about 0.5 cm for every method.
 - Raising the latent-recovery weight 4× or 10× and adding free bits on the KL did not add variety.
-
-Results: [`results/diversity/`](rgb_cube/results/diversity/), [`div/`](rgb_cube/results/div/),
-[`div64/`](rgb_cube/results/div64/), [`divabl/`](rgb_cube/results/divabl/),
-[`latent_sweep/`](rgb_cube/results/latent_sweep/), demonstration sides in
-[`data_sides_keepout.json`](rgb_cube/results/data_sides_keepout.json).
 
 ## Reproduce one result
 
